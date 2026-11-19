@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6-luna",
+  "execution": "Codex subscription; no external model API",
+  "source_hashes": {
+    "index.html": "5a8839075acf9cfe2cb010e735ccb4f348ea10e6b75c91827a654747409fc6ec",
+    "curso.html": "44ef48fcfc39f257c57a1b483cf76ca7d1a39b5e8ddff6e1d14fe069ed8cd227",
+    "landing.html": "2fd210c308f4c058fa5e036104217661e9d2d0a46d9abadf392d24467deccb37",
+    "assets/curso.js": "e1d7f3f64ff58b829b70e0ed1a113bfb73f474494e2cefd17790249fcd179bac"
+  },
+  "units": 1126
+}

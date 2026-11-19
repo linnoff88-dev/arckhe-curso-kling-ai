@@ -1,0 +1,246 @@
+{
+  "slug": "kling-ai",
+  "title": "Kling AI v6.2 — do Básico ao Multi-Shot",
+  "modules": [
+    {
+      "title": "Escolha o caminho e controle as tentativas",
+      "promise": "Registre a configuração, diferencie texto de referência visual e transforme falhas em testes pequenos.",
+      "topics": [
+        {
+          "title": "Modelo não é sinônimo de recurso",
+          "concept": "Modelo é o sistema que gera o resultado. Recurso é a operação que você escolhe, como animar uma imagem ou editar um vídeo. A documentação apresenta VIDEO 3.0 e VIDEO 3.0 Omni, sucessores de linhas anteriores. A conta pode exibir outras opções. Anote o nome completo mostrado, sem presumir equivalência entre elas.",
+          "why": "Um tutorial antigo pode mostrar O1 ou 2.6. Isso ajuda a reconhecer a história do recurso, mas não garante os mesmos botões hoje. Use a documentação indicada e a tela atual em conjunto.",
+          "practice": "Liste quais recursos aparecem na sua conta, sem iniciar uma geração.",
+          "caution": "O curso foi conferido em 25/09/2026. Disponibilidade e preços devem ser revistos na conta. Se houver uma área Labs, trate-a como experimental: confirme função e limites antes de incluí-la no projeto."
+        },
+        {
+          "title": "O orçamento precisa contar tentativas",
+          "concept": "Escolha um teste curto, uma saída e um limite de repetições. Anote o custo que a tela mostra antes de gerar. Multiplique esse custo pelo máximo de tentativas. Para estimar em reais, use o valor efetivamente pago pelo seu pacote dividido pelos créditos que ele ofereceu.",
+          "why": "Essa divisão é uma estimativa de uso, não o preço de uma compra avulsa. Créditos promocionais e vencimento podem mudar a conta. Registre a data e preserve margem para revisar uma tentativa que não funcionou. Exemplo fictício: 20 créditos por tentativa, até três tentativas, dão teto de 60 créditos. Substitua esses números pelos da conta.",
+          "practice": "Calcule um teto com os dados reais da conta e separe uma tentativa para correção.",
+          "caution": "Nunca use um preço antigo do curso como autorização para gastar hoje."
+        },
+        {
+          "title": "Texto descreve o que ainda não existe",
+          "concept": "Texto para vídeo, ou Text to Video, começa sem imagem fornecida. Descreva sujeito, ação, ambiente e estilo. No projeto Rota, podemos imaginar uma mochila laranja numa trilha. Essa descrição não identifica um modelo real de mochila. O gerador ainda decidirá muitos detalhes.",
+          "why": "Use esse caminho para explorar uma ideia sem obrigação de copiar um produto exato. Quanto mais importante for um detalhe específico, mais você precisa defini-lo e depois conferi-lo. Uma descrição longa pode conter contradições.",
+          "practice": "Escreva uma cena em quatro linhas: sujeito, ação, ambiente e aparência.",
+          "caution": "Não atribua fidelidade comercial a uma mochila inventada somente por texto."
+        },
+        {
+          "title": "Imagem fornece a aparência de partida",
+          "concept": "Imagem para vídeo, ou Image to Video, usa uma imagem inicial. Ela já apresenta objeto, enquadramento e luz. O pedido pode concentrar-se na ação e na câmera. Para um produto real, fotografe-o com detalhes visíveis. Para o caso fictício, crie uma imagem própria e revise antes de animar.",
+          "why": "A referência reduz decisões em aberto, mas não congela o produto. Zíperes, alças e proporções ainda podem mudar durante o vídeo. Guarde a imagem inicial para comparar e descreva somente movimentos compatíveis com ela.",
+          "practice": "Escolha uma imagem e escreva uma ação que possa acontecer sem revelar partes escondidas.",
+          "caution": "Uma imagem bonita não substitui a conferência do clipe inteiro."
+        },
+        {
+          "title": "Cinco perguntas antes de culpar o modelo",
+          "concept": "A referência mostra o detalhe necessário? O pedido contém ações contraditórias? A câmera revela uma parte escondida? O movimento cabe no tempo? A configuração corresponde ao recurso desejado? Essas perguntas organizam causas possíveis. Elas não provam sozinhas por que uma geração falhou.",
+          "why": "Uma alça que aparece do nada pode estar ligada a uma rotação ambiciosa ou à referência incompleta. Comece pelo que você consegue observar. Registre o momento do erro e preserve o arquivo para comparar.",
+          "practice": "Classifique um defeito pela pergunta mais útil para investigá-lo.",
+          "caution": "Não transforme uma hipótese de causa em diagnóstico comprovado."
+        },
+        {
+          "title": "Mude uma variável por tentativa",
+          "concept": "Variável é uma escolha que você altera no teste, como velocidade, câmera ou duração. Mantenha as outras decisões. Escreva o resultado esperado e como vai conferir. Um teste útil pode ser trocar uma órbita por câmera parada, preservando imagem, duração e ação.",
+          "why": "Uma melhora observada uma vez ainda pode depender da variação do gerador. Registre isso sem afirmar uma regra universal. O objetivo é encontrar uma configuração utilizável dentro do teto, não provar que uma frase funciona sempre.",
+          "practice": "Compare dois arquivos com uma única diferença planejada e anote limites da comparação.",
+          "caution": "Não gaste repetidamente sem uma nova pergunta ou sem um limite definido."
+        }
+      ]
+    },
+    {
+      "title": "Câmera, duração e ponto de chegada",
+      "promise": "Planeje quatro movimentos comparáveis e teste uma transição com começo e fim observáveis.",
+      "topics": [
+        {
+          "title": "Enquadramento e movimento são decisões diferentes",
+          "concept": "Enquadramento é o que cabe na imagem. Movimento é como o ponto de vista muda durante o plano. Câmera parada mantém a posição. Aproximação avança na direção do objeto. Deslocamento lateral passa ao lado dele. Órbita contorna o objeto. Cada opção revela informações diferentes do espaço.",
+          "why": "Uma foto mostra um enquadramento, mas não comprova qual movimento produziu a visão. Por isso, as figuras desta aula servem para imaginar destinos. A conferência do movimento precisa ser feita em um vídeo real.",
+          "practice": "Desenhe onde a câmera começa e termina para cada movimento. FPV significa visão em primeira pessoa, como se a câmera percorresse o espaço. Deixe esse teste mais complexo para depois das quatro comparações simples.",
+          "caution": "Zoom muda a ampliação; aproximar a câmera muda a posição. Não são descrições idênticas."
+        },
+        {
+          "title": "Um teste justo mantém o restante",
+          "concept": "Prepare quatro pedidos com a mesma imagem inicial, ação, duração e formato. Troque somente a câmera. Use movimentos curtos e lentos para reduzir a quantidade de partes novas reveladas. Antes de gerar, confira se quatro tentativas cabem no teto registrado.",
+          "why": "A câmera parada funciona como referência de comparação. Nos demais testes, observe se o produto permaneceu íntegro e se o movimento serviu à mensagem. A variação mais vistosa pode ser a menos utilizável. Não é preciso escolher a mais complexa.",
+          "practice": "Continuação: gere as quatro variações dentro do teto, salve e compare. Reserve tempo adicional para filas e revisão.",
+          "caution": "Não conclua a comparação de resultados se você só escreveu os quatro pedidos."
+        },
+        {
+          "title": "O movimento precisa terminar em algo observável",
+          "concept": "Descreva o estado inicial, a ação e o estado final. Uma pessoa segura a mochila, apoia no banco e retira as mãos. Ao fim, a mochila está parada. Essa sequência é mais conferível que pedir uma apresentação dinâmica. O estado final também ajuda a planejar o próximo corte.",
+          "why": "Nem todo movimento cabe em poucos segundos. Colocar uma mochila sobre um banco exige menos etapas que caminhar, abrir, retirar objetos e sair. Reduzir ações pode ser melhor que pedir velocidade exagerada.",
+          "practice": "Divida uma ação longa em dois planos com estados finais distintos.",
+          "caution": "Um pedido com horário exato não garante que o modelo siga cada segundo."
+        },
+        {
+          "title": "Duração é espaço para a ação",
+          "concept": "Escolha uma duração oferecida pelo modelo atual. Planeje começo, desenvolvimento e uma breve pausa final. Se o clipe termina antes de completar a ação, simplifique ou aumente o tempo quando isso couber no recurso e orçamento. Depois revise a execução inteira.",
+          "why": "No teste, a câmera fica parada para isolar a ação. Registre onde a mochila toca o banco e quando as mãos saem. Se houver salto ou deformação, a chegada correta no último quadro não basta para aprovar o caminho.",
+          "practice": "Gere uma tentativa curta e marque os momentos de início, contato e repouso.",
+          "caution": "Não confunda terminar na pose certa com executar um movimento plausível."
+        },
+        {
+          "title": "Os dois quadros precisam contar a mesma situação",
+          "concept": "Quadro inicial e quadro final orientam os extremos de um clipe. Prepare duas fotos próprias com a câmera parada. No exemplo, a mochila aparece fechada e depois um pouco aberta. Preserve luz, posição e fundo. A diferença deve corresponder a uma ação possível, sem transformar o objeto inteiro.",
+          "why": "Imagens muito diferentes podem produzir um corte ou uma transformação inesperada. Isso pode servir a um efeito criativo, mas não demonstra continuidade física. Declare primeiro se você deseja uma ação contínua ou uma mudança de cena.",
+          "practice": "Fotografe dois estados próximos de um objeto, mantendo o telefone apoiado no mesmo lugar.",
+          "caution": "Não use a comparação ilustrada como prova de que uma ferramenta executou a transição."
+        },
+        {
+          "title": "Adicionar o fim não substitui o pedido",
+          "concept": "No Kling, procure Start and End Frames, isto é, quadros de início e fim, ou Add End Frame. Adicione as duas imagens na ordem correta. Descreva a transição e confira os controles disponíveis. Gere uma saída dentro do teto, salve e assista inteira.",
+          "why": "Compare os extremos e o caminho. O objeto manteve forma? Houve corte inesperado? A ação foi concluída? Registre a resposta com o arquivo utilizado. Se a função não aparecer no modelo escolhido, deixe esse teste pendente e confira a documentação da conta.",
+          "practice": "Repita com uma diferença menor entre as imagens se a primeira transição inventar uma transformação.",
+          "caution": "A disponibilidade depende do modo. Não substitua silenciosamente dois quadros por apenas um."
+        }
+      ]
+    },
+    {
+      "title": "Limites, tempo e fala",
+      "promise": "Use restrições sem contradições, diferencie efeitos de tempo e confira a sincronização de uma fala.",
+      "topics": [
+        {
+          "title": "O pedido principal vem primeiro",
+          "concept": "Comece pela ação desejada, depois diga o que deve permanecer. Para a mochila: câmera se aproxima lentamente; manter cor, forma e alças. Acrescente uma restrição relevante, como não mudar o fundo. Essa organização é uma técnica de escrita para facilitar revisão, não um comando especial do Kling.",
+          "why": "Às vezes ela é chamada de sanduíche de restrições: preservar, mudar, preservar. O nome não dá poder adicional ao pedido. O que importa é não pedir ações incompatíveis, como câmera totalmente parada e uma órbita completa no mesmo plano.",
+          "practice": "Reescreva um pedido antigo em três linhas: ação, fixos e limite.",
+          "caution": "Não repita dez sinônimos de qualidade no lugar de uma decisão visível."
+        },
+        {
+          "title": "Campo negativo não está em todos os modos",
+          "concept": "Pedido negativo, quando existe no modo escolhido, descreve o que evitar. Ele pode complementar a intenção principal, mas não garantir ausência de defeitos. Confira o campo na sua conta. Se não existir, mantenha a instrução clara no pedido normal e revise o resultado.",
+          "why": "Comece com poucas restrições ligadas ao problema observado. Evitar alças extras faz sentido após identificar esse defeito. Proibir tudo que você imagina pode criar conflito com o cenário ou a ação. O teste continua sendo o arquivo gerado.",
+          "practice": "Compare um pedido enxuto com outro cheio de restrições, mantendo os demais controles e respeitando o teto.",
+          "caution": "Um campo documentado para integração entre programas pode não existir na página que você usa. Confira sua interface."
+        },
+        {
+          "title": "Inverter troca a ordem, acelerar troca o tempo",
+          "concept": "Inversão, ou Reverse, reproduz os quadros na ordem contrária. Uma bolsa levantada pode parecer sendo apoiada. Aceleração reduz o tempo de exibição. Lapso de tempo, também chamado time-lapse, comprime uma mudança longa, como sombras ao longo do dia. São operações diferentes.",
+          "why": "Reverter um gesto com gravidade ou fala pode parecer estranho. Observe tecido, cabelo e contato com a mão. No CapCut, selecione uma cópia do clipe e procure Reverse ou Reverter. Aguarde o processamento antes de avaliar.",
+          "practice": "Compare a versão normal e a invertida de uma ação simples, com o som silenciado.",
+          "caution": "Não inverta uma fala esperando que ela continue compreensível."
+        },
+        {
+          "title": "Interpolação cria quadros intermediários",
+          "concept": "Interpolação estima imagens entre quadros existentes para tornar um movimento mais suave. Ela não é o mesmo que gerar uma cena entre duas fotos. Também não recupera com certeza o movimento real que faltava. Bordas, mãos e tecidos podem ganhar deformações na estimativa.",
+          "why": "Use um teste curto para decidir se a suavidade compensa os novos defeitos. Se a ferramenta não oferecer interpolação no seu modo, não presuma um botão oculto. No projeto, inversão e ajustes de velocidade ficam na edição; confira o recurso disponível.",
+          "practice": "Se houver suavização de movimento no editor, compare uma cópia com e outra sem o efeito.",
+          "caution": "Não apresente interpolação como recurso universal atual do Kling; aqui ensinamos o conceito e sua avaliação."
+        },
+        {
+          "title": "Fala nativa e sincronização posterior",
+          "concept": "Áudio nativo é gerado junto com o vídeo em um modo compatível. Sincronização labial, ou Lip Sync, ajusta movimentos da boca a uma fala fornecida ou criada. O guia legado do Kling descreve esse recurso a partir de vídeo com rosto completo e arquivo de voz. Confira se ele aparece na conta.",
+          "why": "Idiomas e vozes variam por modelo. O guia VIDEO 3.0 consultado lista cinco idiomas e não lista português. Para português, não suponha suporte nativo: confira a documentação atual e teste uma fala autorizada curta no caminho disponível.",
+          "practice": "Compare o que sua conta oferece para fala nativa e para áudio enviado.",
+          "caution": "Não prometa sincronia perfeita nem suporte a idioma que você não confirmou."
+        },
+        {
+          "title": "Revisar fala exige ouvir e olhar",
+          "concept": "Prepare uma frase simples, com pausas naturais. Use sua voz ou uma voz autorizada. O rosto deve aparecer sem a boca coberta. Depois da geração, confira se palavras, idioma, ritmo e boca correspondem. Observe início e fim das frases, dentes e mudanças de expressão.",
+          "why": "Uma pessoa parecer falar não basta. O áudio pode dizer outra coisa ou cortar a última palavra. Ouça sem olhar e depois acompanhe a boca. Registre o problema concreto antes de pedir outra tentativa. A revisão é parte do teste.",
+          "practice": "Continuação: execute um teste curto no recurso disponível, salve e compare fala e boca. Mantenha pendente se não houver acesso.",
+          "caution": "Não use o rosto ou a voz de alguém para criar um depoimento sem autorização."
+        }
+      ]
+    },
+    {
+      "title": "Referências reutilizáveis e edição dirigida",
+      "promise": "Organize um elemento, atribua funções às referências e prepare um movimento compatível com o personagem.",
+      "topics": [
+        {
+          "title": "Um elemento reúne aparências do mesmo assunto",
+          "concept": "Elements é a biblioteca de elementos do Kling. Um elemento pode representar objeto, personagem ou cenário. Para um objeto, prepare fotos do mesmo exemplar em ângulos diferentes. O guia consultado descreve elementos com duas a quatro imagens. Confira os limites mostrados na sua conta.",
+          "why": "As fotos precisam concordar sobre forma, cor e detalhes. Misturar duas mochilas parecidas pode ensinar características incompatíveis. Evite completar uma lateral real com uma imagem inventada sem revisar. Referências coerentes ajudam, mas não garantem preservação no vídeo.",
+          "practice": "Compare frente e lateral do mesmo objeto antes de enviá-las.",
+          "caution": "Mais imagens não compensam referências contraditórias."
+        },
+        {
+          "title": "Salvar o elemento ainda exige conferir a ficha",
+          "concept": "Procure Elements ou Assets, a área de elementos e arquivos, e a opção de criar elemento. Envie uma imagem principal e uma complementar. Dê um nome de trabalho e revise a descrição sugerida. Salve e reabra a ficha para confirmar as imagens usadas.",
+          "why": "Na geração compatível, selecione o elemento pela interface. Escrever seu nome sem vinculá-lo pode virar apenas texto. Faça um teste curto depois e confira se a referência influenciou o resultado. Guarde o nome e a configuração para repetir.",
+          "practice": "Continuação: vincule o elemento a um teste simples e compare com uma tentativa sem vínculo, se couber no teto.",
+          "caution": "Se a conta não oferecer a biblioteca, registre a limitação. Uma pasta de fotos não equivale ao elemento salvo na ferramenta."
+        },
+        {
+          "title": "Referência precisa ter papel no pedido",
+          "concept": "Omni aceita combinações de referências em modos compatíveis. Uma imagem pode mostrar o produto; outra, o ambiente. Um vídeo pode fornecer contexto ou movimento. Selecione cada arquivo na interface e use as referências que ela apresenta, frequentemente identificadas com arroba. Não invente um identificador que não foi criado.",
+          "why": "No projeto Rota, queremos preservar a mochila e trocar somente o ambiente. Escreva qual referência define cada parte. Acrescentar arquivos desnecessários torna mais difícil saber o que guiou o resultado. Comece com poucos materiais e funções explícitas.",
+          "practice": "Monte um mapa com arquivo, função e detalhe que deve ser preservado.",
+          "caution": "O limite de referências depende do modo e da presença de vídeo; confira antes de planejar um lote."
+        },
+        {
+          "title": "Editar um vídeo é pedir uma mudança delimitada",
+          "concept": "A documentação de Omni remete ao fluxo de edição do O1. Nele, um vídeo de origem orienta uma modificação. Escreva o que muda e o que permanece. Por exemplo: trocar o fundo por um banco de parque, preservando a mochila, o gesto e o enquadramento.",
+          "why": "Esse pedido ainda pode alterar detalhes que você queria manter. Para avaliar, compare original e resultado ao longo do tempo. Anote a mesma região nos dois arquivos. Se o gesto mudou, a edição não cumpriu a restrição mesmo que o fundo tenha ficado bonito.",
+          "practice": "Continuação: execute uma edição curta, salve o resultado e compare objeto, gesto e fundo com o original.",
+          "caution": "Nunca sobrescreva o único arquivo original ao testar uma edição."
+        },
+        {
+          "title": "Imagem define aparência; vídeo orienta o gesto",
+          "concept": "Motion Control significa controle de movimento por referência. O fluxo usa uma imagem de personagem e um vídeo de ação em modo compatível. Prepare enquadramentos semelhantes: corpo inteiro com corpo inteiro, ou meio corpo com meio corpo. Escolha uma pessoa visível e um gesto moderado.",
+          "why": "Para o primeiro teste, grave um aceno curto em um plano contínuo. Deixe espaço para a mão e evite objetos cobrindo o rosto. A referência não precisa ter uma atuação complicada. Clareza do gesto importa mais que espetáculo.",
+          "practice": "Grave um gesto simples sem movimentar a câmera e confira se o corpo continua visível.",
+          "caution": "Use sua própria gravação ou autorização da pessoa; não copie atuação de terceiros sem permissão."
+        },
+        {
+          "title": "Compatibilidade antes de confirmar",
+          "concept": "No recurso Motion Control, confira os campos de imagem e vídeo de movimento. Orientação indica qual referência guia a direção do personagem; não é a proporção do arquivo. Verifique as opções disponíveis. Algumas preservam a orientação do vídeo; outras partem da imagem. O guia atual também descreve vínculo facial em condições específicas. Não suponha que esse vínculo preserve roupa ou acessórios.",
+          "why": "O teste deve observar gesto, rosto e bordas do corpo. Se a mão some ao sair do quadro, melhore a referência antes de aumentar o movimento. Registre os limites de arquivo que a conta apresenta, pois dependem do modo.",
+          "practice": "Continuação: faça um teste com imagem autorizada e sua gravação; salve e compare o gesto completo.",
+          "caution": "Uma imagem parada do personagem não comprova transferência de movimento."
+        }
+      ]
+    },
+    {
+      "title": "Monte cenas e confira a continuidade",
+      "promise": "Gere uma sequência curta, avalie a passagem entre planos e reúna evidências do seu processo.",
+      "topics": [
+        {
+          "title": "Plano é um trecho contínuo da cena",
+          "concept": "Multi-Shot significa vários planos numa geração. O guia do VIDEO 3.0 apresenta uma opção automática e outra personalizada. No modo compatível, ative Multi-Shot e procure a personalização dos planos. A interface atual define quantos cabem e qual duração aceita.",
+          "why": "Para Rota, planeje três funções: apresentar a mochila, mostrar o zíper e encerrar com o objeto inteiro. Cada plano precisa de uma ação simples. Some as durações e confira o total antes de confirmar. Não sobrecarregue um plano curto com várias ações.",
+          "practice": "Desenhe três cartões e escreva uma função em cada um.",
+          "caution": "Se a opção não aparecer, registre a limitação; três arquivos montados depois não comprovam uma geração Multi-Shot."
+        },
+        {
+          "title": "A sequência precisa sobreviver aos cortes",
+          "concept": "Preserve forma, alças, luz e cenário entre os planos. Uma câmera mais próxima pode mudar o que aparece, mas não deveria inventar outro bolso. Após a geração, assista sem pausar para perceber o ritmo. Depois pare em cada corte para comparar os detalhes.",
+          "why": "No primeiro teste, mantenha o objeto imóvel e limite a ação ao zíper, se a referência permitir. Uma sequência estática com continuidade pode ensinar mais que três movimentos difíceis. Registre o que a ferramenta executou e o que mudou sem pedido.",
+          "practice": "Continuação: corrija um plano ou simplifique a ação, respeitando o teto; preserve também o primeiro resultado.",
+          "caution": "A ordem dos pedidos não garante a ordem nem a fidelidade do resultado. Confira o vídeo inteiro."
+        },
+        {
+          "title": "O último quadro pode preparar a próxima entrada",
+          "concept": "Quadro é uma imagem de um instante do vídeo. Pause perto do fim e salve uma imagem limpa, se sua ferramenta permitir. Ela pode servir como entrada de imagem para vídeo em outra geração. Confira se não contém deformação ou desfoque antes de reutilizar.",
+          "why": "Compare posição do objeto, direção da luz e gesto em andamento. No exemplo, a mão termina junto ao zíper; a continuação deve partir dessa situação. Uma imagem fixa guarda aparência e posição, mas não registra toda a velocidade do movimento.",
+          "practice": "Extraia um quadro de um vídeo próprio e anote quais condições precisam continuar.",
+          "caution": "Uma captura borrada pode propagar o problema; escolha um instante utilizável ou refaça o plano."
+        },
+        {
+          "title": "Referência de vídeo oferece outro caminho",
+          "concept": "O guia do O1 descreve pedidos de próximo plano e plano anterior com um vídeo vinculado. Omni incorpora fluxos de referência e edição da mesma família. Procure o recurso compatível na conta e selecione o vídeo real antes de usar o identificador apresentado.",
+          "why": "Escreva a continuação desejada e os detalhes que precisam permanecer. Para um plano anterior, descreva uma situação que leve ao começo do original. A ferramenta pode gerar uma proposta, mas o encaixe precisa ser conferido na montagem. Não assuma continuidade automática.",
+          "practice": "Continuação: teste o próximo plano ou o anterior em modo compatível e assista aos dois arquivos em sequência.",
+          "caution": "Se usar apenas o último quadro, registre imagem para vídeo; não rotule como referência de vídeo."
+        },
+        {
+          "title": "Cada experimento precisa deixar uma evidência",
+          "concept": "Monte uma tabela com operação, configuração, arquivo, revisão e decisão. Inclua texto para vídeo, imagem para vídeo, quatro câmeras, começo e fim, Elements e Multi-Shot. Registre também áudio, edição e movimento se conseguiu executar esses recursos. Marque acesso indisponível separadamente de resultado reprovado.",
+          "why": "O projeto final usa uma sequência curta de produto, acompanhada da tabela. As práticas curtas prepararam decisões; os testes de produção exigem tempo adicional. Reserve sessões para executar as pendências dentro do teto. Não declare domínio de uma operação que ainda não testou.",
+          "practice": "Continuação necessária: execute os testes pendentes que compõem sua entrega, salve os arquivos e atualize a tabela.",
+          "caution": "Um recurso inacessível pode ficar fora do escopo final, mas a limitação precisa aparecer na apresentação."
+        },
+        {
+          "title": "A aprovação reúne imagem, movimento e uso",
+          "concept": "Assista à sequência inteira e confira produto, ação, cortes e áudio, quando houver. Verifique se o formato e a duração atendem ao uso planejado. Guarde o arquivo final separado dos testes. Inclua uma nota curta com a configuração e as limitações observadas.",
+          "why": "Para Rota, a aprovação exige reconhecer a mesma mochila nos planos. Para um produto real, confira a aparência contra as fotos próprias. Se houver erro relevante, simplifique o plano ou substitua por material real autorizado. Nenhum efeito compensa apresentar outro produto.",
+          "practice": "Refaça um teste com uma única mudança e registre o que melhorou ou permaneceu incerto.",
+          "caution": "O curso não comprova resultados de receita, economia ou fidelidade absoluta; suas evidências são os arquivos revisados."
+        }
+      ]
+    }
+  ]
+}

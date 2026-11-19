@@ -1,0 +1,60 @@
+{
+  "id": "kling-ai-v62",
+  "titulo": "Kling AI v6.2 — do Básico ao Multi-Shot",
+  "titulo_html": "Kling AI: <em>da ideia à sequência</em>",
+  "curso_curto": "Kling AI v6.2",
+  "kicker": "Kling AI v6.2 · 5 módulos · 15 aulas",
+  "lead": "Escolha entradas, teste câmera e movimento, preserve referências e revise uma sequência de planos. Registre evidências e custos de cada experimento.",
+  "imagem_trilha": "assets/img/trilha.webp",
+  "alt_trilha": "Videomaker e lojista planejam cenas para uma mochila laranja.",
+  "rodape": "Kling AI v6.2 · INEMA.CLUB PRO · <a href=\"landing.html\">sobre o curso</a>",
+  "landing": "landing.html",
+  "glossario": true,
+  "modulos": [
+    {
+      "titulo": "Módulo 1 · Escolha o caminho e controle as tentativas",
+      "resumo": "Registre a configuração, diferencie texto de referência visual e transforme falhas em testes pequenos.",
+      "aulas": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "titulo": "Módulo 2 · Câmera, duração e ponto de chegada",
+      "resumo": "Planeje quatro movimentos comparáveis e teste uma transição com começo e fim observáveis.",
+      "aulas": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "titulo": "Módulo 3 · Limites, tempo e fala",
+      "resumo": "Use restrições sem contradições, diferencie efeitos de tempo e confira a sincronização de uma fala.",
+      "aulas": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "titulo": "Módulo 4 · Referências reutilizáveis e edição dirigida",
+      "resumo": "Organize um elemento, atribua funções às referências e prepare um movimento compatível com o personagem.",
+      "aulas": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Módulo 5 · Monte cenas e confira a continuidade",
+      "resumo": "Gere uma sequência curta, avalie a passagem entre planos e reúna evidências do seu processo.",
+      "aulas": [
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}
