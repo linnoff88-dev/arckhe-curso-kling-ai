@@ -1,683 +1,683 @@
 [
   {
-    "titulo": "Conheça sua configuração e o limite de gasto",
-    "entrega": "registrar modelo, recurso e orçamento de um teste",
+    "titulo": "ConheÃ§a sua configuraÃ§Ã£o e o limite de gasto",
+    "entrega": "registrar modelo, recurso e orÃ§amento de um teste",
     "dor": "O nome Kling aparece em recursos diferentes. Antes de testar uma promessa, descubra qual recurso sua conta realmente oferece.",
-    "antes": "Escolher o botão mais novo e gerar várias saídas sem conferir o custo.",
-    "depois": "Registrar modelo, recurso, duração, uma saída e teto antes do teste.",
+    "antes": "Escolher o botÃ£o mais novo e gerar vÃ¡rias saÃ­das sem conferir o custo.",
+    "depois": "Registrar modelo, recurso, duraÃ§Ã£o, uma saÃ­da e teto antes do teste.",
     "campos": [
-      "Caso: mochila fictícia Rota, laranja e preta",
+      "Caso: mochila fictÃ­cia Rota, laranja e preta",
       "Registro: modelo e recurso exibidos na conta",
-      "Teto: custo por tentativa × número máximo"
+      "Teto: custo por tentativa Ã— nÃºmero mÃ¡ximo"
     ],
     "passos": [
-      "Abra kling.ai e entre na sua conta. Localize a área de vídeo e anote os recursos disponíveis.",
-      "Escolha um teste curto sem confirmar. Copie modelo, duração, formato, áudio e custo exibidos.",
-      "Calcule o teto e registre a situação do acesso. Se não há saldo, marque execução pendente e siga apenas o planejamento."
+      "Abra kling.ai e entre na sua conta. Localize a Ã¡rea de vÃ­deo e anote os recursos disponÃ­veis.",
+      "Escolha um teste curto sem confirmar. Copie modelo, duraÃ§Ã£o, formato, Ã¡udio e custo exibidos.",
+      "Calcule o teto e registre a situaÃ§Ã£o do acesso. Se nÃ£o hÃ¡ saldo, marque execuÃ§Ã£o pendente e siga apenas o planejamento."
     ],
-    "molde": "Modelo: <nome da tela>\nRecurso: <operação>\nDuração/formato/áudio: <configuração>\nSaídas: 1\nCusto por tentativa: <créditos>\nMáximo de tentativas: <número>\nTeto: <multiplicação>\nAcesso: pronto / pendente",
-    "pronto": "a ficha contém configuração real, teto e situação do acesso",
-    "confira": "Registre o modelo efetivamente usado; um nome de tutorial não comprova a configuração da sua conta.",
-    "calma": "Sem acesso, anote o que falta. Você consegue planejar agora, mas as práticas de geração ficam pendentes.",
+    "molde": "Modelo: <nome da tela>\nRecurso: <operaÃ§Ã£o>\nDuraÃ§Ã£o/formato/Ã¡udio: <configuraÃ§Ã£o>\nSaÃ­das: 1\nCusto por tentativa: <crÃ©ditos>\nMÃ¡ximo de tentativas: <nÃºmero>\nTeto: <multiplicaÃ§Ã£o>\nAcesso: pronto / pendente",
+    "pronto": "a ficha contÃ©m configuraÃ§Ã£o real, teto e situaÃ§Ã£o do acesso",
+    "confira": "Registre o modelo efetivamente usado; um nome de tutorial nÃ£o comprova a configuraÃ§Ã£o da sua conta.",
+    "calma": "Sem acesso, anote o que falta. VocÃª consegue planejar agora, mas as prÃ¡ticas de geraÃ§Ã£o ficam pendentes.",
     "q": "Dois modos mostram custos diferentes. Como escolher o teto?",
     "opcoes": [
-      "Calcular com o custo exibido na configuração escolhida",
-      "Ignorar o áudio porque não muda o resultado",
-      "Usar o preço lembrado de um vídeo antigo"
+      "Calcular com o custo exibido na configuraÃ§Ã£o escolhida",
+      "Ignorar o Ã¡udio porque nÃ£o muda o resultado",
+      "Usar o preÃ§o lembrado de um vÃ­deo antigo"
     ],
     "correta": 0,
-    "observacao": "As referências e a mochila mostram o assunto do projeto. A ilustração não apresenta preços nem uma tela real do Kling.",
+    "observacao": "As referÃªncias e a mochila mostram o assunto do projeto. A ilustraÃ§Ã£o nÃ£o apresenta preÃ§os nem uma tela real do Kling.",
     "ex1": "Luiza, videomaker de 34 anos, registra o modelo em cada arquivo para comparar testes.",
-    "ex2": "Davi, lojista de 57 anos, limita o gasto antes de aprovar a produção da mochila fictícia.",
-    "tarefa": "Conheça sua configuração e o limite de gasto",
+    "ex2": "Davi, lojista de 57 anos, limita o gasto antes de aprovar a produÃ§Ã£o da mochila fictÃ­cia.",
+    "tarefa": "ConheÃ§a sua configuraÃ§Ã£o e o limite de gasto",
     "resumo": [
-      "Caso: mochila fictícia Rota, laranja e preta",
+      "Caso: mochila fictÃ­cia Rota, laranja e preta",
       "Registro: modelo e recurso exibidos na conta",
-      "Teto: custo por tentativa × número máximo"
+      "Teto: custo por tentativa Ã— nÃºmero mÃ¡ximo"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
         "Dois modos mostram custos diferentes. Como escolher o teto?",
-        "Calcular com o custo exibido na configuração escolhida"
+        "Calcular com o custo exibido na configuraÃ§Ã£o escolhida"
       ],
       [
         "O que conferir antes de seguir?",
-        "Registre o modelo efetivamente usado; um nome de tutorial não comprova a configuração da sua conta."
+        "Registre o modelo efetivamente usado; um nome de tutorial nÃ£o comprova a configuraÃ§Ã£o da sua conta."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "a ficha contém configuração real, teto e situação do acesso"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "a ficha contÃ©m configuraÃ§Ã£o real, teto e situaÃ§Ã£o do acesso"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Escolha entre texto e imagem para vídeo",
+    "titulo": "Escolha entre texto e imagem para vÃ­deo",
     "entrega": "preparar dois pedidos e escolher o caminho para seu caso",
-    "dor": "Um pedido escrito pode inventar bem uma cena e representar mal um produto específico. A entrada deve combinar com o que precisa ser fiel.",
-    "antes": "Pedir a mochila exata da loja usando apenas a expressão mochila bonita.",
-    "depois": "Usar a foto do produto quando forma e detalhes precisam ser reconhecíveis.",
+    "dor": "Um pedido escrito pode inventar bem uma cena e representar mal um produto especÃ­fico. A entrada deve combinar com o que precisa ser fiel.",
+    "antes": "Pedir a mochila exata da loja usando apenas a expressÃ£o mochila bonita.",
+    "depois": "Usar a foto do produto quando forma e detalhes precisam ser reconhecÃ­veis.",
     "campos": [
-      "Texto para vídeo: explorar uma cena inventada",
-      "Imagem para vídeo: partir de uma referência revisada",
-      "Decisão: fidelidade necessária e material disponível"
+      "Texto para vÃ­deo: explorar uma cena inventada",
+      "Imagem para vÃ­deo: partir de uma referÃªncia revisada",
+      "DecisÃ£o: fidelidade necessÃ¡ria e material disponÃ­vel"
     ],
     "passos": [
-      "Escreva um pedido de texto para vídeo para a mochila fictícia ou outro objeto simples.",
-      "Separe uma foto própria e escreva um pedido de movimento para ela. Não envie ainda.",
+      "Escreva um pedido de texto para vÃ­deo para a mochila fictÃ­cia ou outro objeto simples.",
+      "Separe uma foto prÃ³pria e escreva um pedido de movimento para ela. NÃ£o envie ainda.",
       "Escolha qual dos dois caminhos atende melhor ao seu objetivo e explique a escolha em uma frase."
     ],
-    "molde": "Texto: mochila laranja sobre banco de madeira, tecido move levemente com a brisa, floresta ao fundo, fotografia natural.\nImagem: usar minha foto; câmera parada, tecido move levemente, preservar forma e alças.\nEscolha: <texto ou imagem>\nMotivo: <fidelidade ou exploração>",
-    "pronto": "dois pedidos estão escritos e a escolha está ligada à fidelidade necessária",
-    "confira": "Em imagem para vídeo, o movimento precisa ser compatível com a imagem inicial.",
-    "calma": "Se ainda não tem foto, planeje a versão de texto. Para representar um produto real, volte com uma referência própria.",
-    "q": "O objetivo é mostrar uma mochila real com seu zíper específico. Qual entrada ajuda mais?",
+    "molde": "Texto: mochila laranja sobre banco de madeira, tecido move levemente com a brisa, floresta ao fundo, fotografia natural.\nImagem: usar minha foto; cÃ¢mera parada, tecido move levemente, preservar forma e alÃ§as.\nEscolha: <texto ou imagem>\nMotivo: <fidelidade ou exploraÃ§Ã£o>",
+    "pronto": "dois pedidos estÃ£o escritos e a escolha estÃ¡ ligada Ã  fidelidade necessÃ¡ria",
+    "confira": "Em imagem para vÃ­deo, o movimento precisa ser compatÃ­vel com a imagem inicial.",
+    "calma": "Se ainda nÃ£o tem foto, planeje a versÃ£o de texto. Para representar um produto real, volte com uma referÃªncia prÃ³pria.",
+    "q": "O objetivo Ã© mostrar uma mochila real com seu zÃ­per especÃ­fico. Qual entrada ajuda mais?",
     "opcoes": [
       "Uma imagem de outra mochila parecida",
-      "Uma descrição vaga sem imagem",
-      "Uma foto própria com o zíper visível"
+      "Uma descriÃ§Ã£o vaga sem imagem",
+      "Uma foto prÃ³pria com o zÃ­per visÃ­vel"
     ],
     "correta": 2,
-    "observacao": "O desenho representa uma ideia por construir; a fotografia representa uma aparência fornecida. São entradas diferentes para o planejamento.",
-    "ex1": "Luiza usa texto para explorar um cenário fictício, sem prometer um produto idêntico.",
-    "ex2": "Davi prefere a foto da mochila quando precisa conferir o bolso e o zíper.",
-    "tarefa": "Escolha entre texto e imagem para vídeo",
+    "observacao": "O desenho representa uma ideia por construir; a fotografia representa uma aparÃªncia fornecida. SÃ£o entradas diferentes para o planejamento.",
+    "ex1": "Luiza usa texto para explorar um cenÃ¡rio fictÃ­cio, sem prometer um produto idÃªntico.",
+    "ex2": "Davi prefere a foto da mochila quando precisa conferir o bolso e o zÃ­per.",
+    "tarefa": "Escolha entre texto e imagem para vÃ­deo",
     "resumo": [
-      "Texto para vídeo: explorar uma cena inventada",
-      "Imagem para vídeo: partir de uma referência revisada",
-      "Decisão: fidelidade necessária e material disponível"
+      "Texto para vÃ­deo: explorar uma cena inventada",
+      "Imagem para vÃ­deo: partir de uma referÃªncia revisada",
+      "DecisÃ£o: fidelidade necessÃ¡ria e material disponÃ­vel"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "O objetivo é mostrar uma mochila real com seu zíper específico. Qual entrada ajuda mais?",
-        "Uma foto própria com o zíper visível"
+        "O objetivo Ã© mostrar uma mochila real com seu zÃ­per especÃ­fico. Qual entrada ajuda mais?",
+        "Uma foto prÃ³pria com o zÃ­per visÃ­vel"
       ],
       [
         "O que conferir antes de seguir?",
-        "Em imagem para vídeo, o movimento precisa ser compatível com a imagem inicial."
+        "Em imagem para vÃ­deo, o movimento precisa ser compatÃ­vel com a imagem inicial."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "dois pedidos estão escritos e a escolha está ligada à fidelidade necessária"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "dois pedidos estÃ£o escritos e a escolha estÃ¡ ligada Ã  fidelidade necessÃ¡ria"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Transforme uma falha em uma mudança pequena",
-    "entrega": "diagnosticar um defeito e escrever um teste de correção",
-    "dor": "Quando tudo muda entre duas tentativas, você não sabe o que ajudou. Um diagnóstico concreto torna o próximo teste mais útil.",
-    "antes": "Vídeo ruim; trocar modelo, luz, imagem e câmera de uma vez.",
-    "depois": "Alça extra aparece no meio; testar câmera parada com a mesma imagem.",
+    "titulo": "Transforme uma falha em uma mudanÃ§a pequena",
+    "entrega": "diagnosticar um defeito e escrever um teste de correÃ§Ã£o",
+    "dor": "Quando tudo muda entre duas tentativas, vocÃª nÃ£o sabe o que ajudou. Um diagnÃ³stico concreto torna o prÃ³ximo teste mais Ãºtil.",
+    "antes": "VÃ­deo ruim; trocar modelo, luz, imagem e cÃ¢mera de uma vez.",
+    "depois": "AlÃ§a extra aparece no meio; testar cÃ¢mera parada com a mesma imagem.",
     "campos": [
       "Defeito: o que mudou e em qual momento",
-      "Hipótese: qual decisão pode estar relacionada",
-      "Teste: alterar somente uma variável"
+      "HipÃ³tese: qual decisÃ£o pode estar relacionada",
+      "Teste: alterar somente uma variÃ¡vel"
     ],
     "passos": [
-      "Use um clipe seu ou o defeito ilustrado nesta aula. Descreva o que está errado sem adjetivos vagos.",
-      "Escolha uma das cinco perguntas para investigar. Escreva a hipótese como possibilidade.",
-      "Defina uma mudança e um critério de comparação. Se usar só a ilustração, registre que o teste ainda não foi executado."
+      "Use um clipe seu ou o defeito ilustrado nesta aula. Descreva o que estÃ¡ errado sem adjetivos vagos.",
+      "Escolha uma das cinco perguntas para investigar. Escreva a hipÃ³tese como possibilidade.",
+      "Defina uma mudanÃ§a e um critÃ©rio de comparaÃ§Ã£o. Se usar sÃ³ a ilustraÃ§Ã£o, registre que o teste ainda nÃ£o foi executado."
     ],
-    "molde": "Observação: <defeito e momento, ou painel ilustrativo>\nHipótese: pode estar relacionado a <decisão>\nVou alterar somente: <variável>\nVou manter: <demais condições>\nEsperado: <resultado verificável>\nSituação: planejado / testado com arquivo <nome>",
-    "pronto": "o diagnóstico separa observação, hipótese e teste ainda a executar",
-    "confira": "Um plano de correção não é evidência de que o problema foi resolvido.",
-    "calma": "Sem um vídeo próprio, descreva a alça extra ou o zíper estranho na figura. Registre o exercício como análise de ilustração.",
-    "q": "Você mudou cinco coisas e o resultado melhorou. O que pode concluir?",
+    "molde": "ObservaÃ§Ã£o: <defeito e momento, ou painel ilustrativo>\nHipÃ³tese: pode estar relacionado a <decisÃ£o>\nVou alterar somente: <variÃ¡vel>\nVou manter: <demais condiÃ§Ãµes>\nEsperado: <resultado verificÃ¡vel>\nSituaÃ§Ã£o: planejado / testado com arquivo <nome>",
+    "pronto": "o diagnÃ³stico separa observaÃ§Ã£o, hipÃ³tese e teste ainda a executar",
+    "confira": "Um plano de correÃ§Ã£o nÃ£o Ã© evidÃªncia de que o problema foi resolvido.",
+    "calma": "Sem um vÃ­deo prÃ³prio, descreva a alÃ§a extra ou o zÃ­per estranho na figura. Registre o exercÃ­cio como anÃ¡lise de ilustraÃ§Ã£o.",
+    "q": "VocÃª mudou cinco coisas e o resultado melhorou. O que pode concluir?",
     "opcoes": [
-      "Uma frase específica resolveu tudo",
-      "A versão melhorou, mas a causa não está isolada",
+      "Uma frase especÃ­fica resolveu tudo",
+      "A versÃ£o melhorou, mas a causa nÃ£o estÃ¡ isolada",
       "O modelo nunca mais vai cometer o erro"
     ],
     "correta": 1,
-    "observacao": "O painel central foi criado com defeitos para inspeção. Os quadros são ilustrações independentes, não uma extração de vídeo real.",
-    "ex1": "Luiza anota o segundo do defeito e testa uma câmera mais simples.",
-    "ex2": "Davi só aprova a correção depois de assistir ao novo arquivo inteiro.",
-    "tarefa": "Transforme uma falha em uma mudança pequena",
+    "observacao": "O painel central foi criado com defeitos para inspeÃ§Ã£o. Os quadros sÃ£o ilustraÃ§Ãµes independentes, nÃ£o uma extraÃ§Ã£o de vÃ­deo real.",
+    "ex1": "Luiza anota o segundo do defeito e testa uma cÃ¢mera mais simples.",
+    "ex2": "Davi sÃ³ aprova a correÃ§Ã£o depois de assistir ao novo arquivo inteiro.",
+    "tarefa": "Transforme uma falha em uma mudanÃ§a pequena",
     "resumo": [
       "Defeito: o que mudou e em qual momento",
-      "Hipótese: qual decisão pode estar relacionada",
-      "Teste: alterar somente uma variável"
+      "HipÃ³tese: qual decisÃ£o pode estar relacionada",
+      "Teste: alterar somente uma variÃ¡vel"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Você mudou cinco coisas e o resultado melhorou. O que pode concluir?",
-        "A versão melhorou, mas a causa não está isolada"
+        "VocÃª mudou cinco coisas e o resultado melhorou. O que pode concluir?",
+        "A versÃ£o melhorou, mas a causa nÃ£o estÃ¡ isolada"
       ],
       [
         "O que conferir antes de seguir?",
-        "Um plano de correção não é evidência de que o problema foi resolvido."
+        "Um plano de correÃ§Ã£o nÃ£o Ã© evidÃªncia de que o problema foi resolvido."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "o diagnóstico separa observação, hipótese e teste ainda a executar"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "o diagnÃ³stico separa observaÃ§Ã£o, hipÃ³tese e teste ainda a executar"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Compare quatro escolhas de câmera",
-    "entrega": "escrever quatro variações que mudam somente a câmera",
-    "dor": "Câmera cinematográfica não diz como o olhar se desloca. Nomear o movimento permite comparar uma intenção com o resultado.",
-    "antes": "Mudar cenário, luz e movimento em cada versão de câmera.",
-    "depois": "Manter tudo igual e comparar parada, aproximação, deslocamento lateral e órbita curta.",
+    "titulo": "Compare quatro escolhas de cÃ¢mera",
+    "entrega": "escrever quatro variaÃ§Ãµes que mudam somente a cÃ¢mera",
+    "dor": "CÃ¢mera cARCKHÉtogrÃ¡fica nÃ£o diz como o olhar se desloca. Nomear o movimento permite comparar uma intenÃ§Ã£o com o resultado.",
+    "antes": "Mudar cenÃ¡rio, luz e movimento em cada versÃ£o de cÃ¢mera.",
+    "depois": "Manter tudo igual e comparar parada, aproximaÃ§Ã£o, deslocamento lateral e Ã³rbita curta.",
     "campos": [
-      "Fixos: imagem, ação, duração e formato",
-      "Variações: quatro movimentos de câmera",
-      "Critério: produto íntegro e movimento útil"
+      "Fixos: imagem, aÃ§Ã£o, duraÃ§Ã£o e formato",
+      "VariaÃ§Ãµes: quatro movimentos de cÃ¢mera",
+      "CritÃ©rio: produto Ã­ntegro e movimento Ãºtil"
     ],
     "passos": [
-      "Escolha uma imagem própria de objeto. Escreva uma ação simples ou declare objeto imóvel.",
-      "Copie o pedido-base quatro vezes e altere apenas a câmera conforme as quatro opções.",
-      "Anote o custo previsto das quatro tentativas e o critério de aprovação. A geração fica para a continuação, dentro do teto."
+      "Escolha uma imagem prÃ³pria de objeto. Escreva uma aÃ§Ã£o simples ou declare objeto imÃ³vel.",
+      "Copie o pedido-base quatro vezes e altere apenas a cÃ¢mera conforme as quatro opÃ§Ãµes.",
+      "Anote o custo previsto das quatro tentativas e o critÃ©rio de aprovaÃ§Ã£o. A geraÃ§Ã£o fica para a continuaÃ§Ã£o, dentro do teto."
     ],
-    "molde": "Modelo: <copiar da conta>\nDuração: <valor>\nFormato: <proporção>\nBase: mochila imóvel sobre banco, mesma luz e duração.\nA: câmera parada.\nB: aproximação lenta e curta.\nC: deslocamento lateral curto, objeto no quadro.\nD: órbita curta ao redor do objeto.\nConferir: forma, alças e utilidade do movimento.\nTeto: <custo real de quatro tentativas>",
-    "pronto": "quatro pedidos diferem apenas na câmera e têm critério e teto registrados",
-    "confira": "Para comparar resultados, você precisa gerar e assistir aos quatro arquivos; a ficha comprova somente o planejamento.",
-    "calma": "Se o orçamento só permite um teste, escolha câmera parada como base e registre as outras variações pendentes.",
-    "q": "Qual mudança preserva melhor a comparação das quatro câmeras?",
+    "molde": "Modelo: <copiar da conta>\nDuraÃ§Ã£o: <valor>\nFormato: <proporÃ§Ã£o>\nBase: mochila imÃ³vel sobre banco, mesma luz e duraÃ§Ã£o.\nA: cÃ¢mera parada.\nB: aproximaÃ§Ã£o lenta e curta.\nC: deslocamento lateral curto, objeto no quadro.\nD: Ã³rbita curta ao redor do objeto.\nConferir: forma, alÃ§as e utilidade do movimento.\nTeto: <custo real de quatro tentativas>",
+    "pronto": "quatro pedidos diferem apenas na cÃ¢mera e tÃªm critÃ©rio e teto registrados",
+    "confira": "Para comparar resultados, vocÃª precisa gerar e assistir aos quatro arquivos; a ficha comprova somente o planejamento.",
+    "calma": "Se o orÃ§amento sÃ³ permite um teste, escolha cÃ¢mera parada como base e registre as outras variaÃ§Ãµes pendentes.",
+    "q": "Qual mudanÃ§a preserva melhor a comparaÃ§Ã£o das quatro cÃ¢meras?",
     "opcoes": [
-      "Trocar também a imagem inicial",
+      "Trocar tambÃ©m a imagem inicial",
       "Trocar modelo e luz em cada tentativa",
-      "Trocar só o movimento de câmera"
+      "Trocar sÃ³ o movimento de cÃ¢mera"
     ],
     "correta": 2,
-    "observacao": "Os quatro enquadramentos sugerem diferentes posições. Uma imagem estática não demonstra movimento nem garante continuidade.",
-    "ex1": "Luiza usa a mesma referência para descobrir se uma aproximação curta já destaca o produto.",
+    "observacao": "Os quatro enquadramentos sugerem diferentes posiÃ§Ãµes. Uma imagem estÃ¡tica nÃ£o demonstra movimento nem garante continuidade.",
+    "ex1": "Luiza usa a mesma referÃªncia para descobrir se uma aproximaÃ§Ã£o curta jÃ¡ destaca o produto.",
     "ex2": "Davi compara a legibilidade da mochila, sem escolher automaticamente o efeito mais chamativo.",
-    "tarefa": "Compare quatro escolhas de câmera",
+    "tarefa": "Compare quatro escolhas de cÃ¢mera",
     "resumo": [
-      "Fixos: imagem, ação, duração e formato",
-      "Variações: quatro movimentos de câmera",
-      "Critério: produto íntegro e movimento útil"
+      "Fixos: imagem, aÃ§Ã£o, duraÃ§Ã£o e formato",
+      "VariaÃ§Ãµes: quatro movimentos de cÃ¢mera",
+      "CritÃ©rio: produto Ã­ntegro e movimento Ãºtil"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Qual mudança preserva melhor a comparação das quatro câmeras?",
-        "Trocar só o movimento de câmera"
+        "Qual mudanÃ§a preserva melhor a comparaÃ§Ã£o das quatro cÃ¢meras?",
+        "Trocar sÃ³ o movimento de cÃ¢mera"
       ],
       [
         "O que conferir antes de seguir?",
-        "Para comparar resultados, você precisa gerar e assistir aos quatro arquivos; a ficha comprova somente o planejamento."
+        "Para comparar resultados, vocÃª precisa gerar e assistir aos quatro arquivos; a ficha comprova somente o planejamento."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "quatro pedidos diferem apenas na câmera e têm critério e teto registrados"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "quatro pedidos diferem apenas na cÃ¢mera e tÃªm critÃ©rio e teto registrados"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Escreva uma ação com ponto de chegada",
-    "entrega": "definir começo, movimento e estado final de um plano",
-    "dor": "Uma ação sem fim pode continuar girando ou mudando até o corte. Um ponto de chegada ajuda a revisar o que realmente aconteceu.",
+    "titulo": "Escreva uma aÃ§Ã£o com ponto de chegada",
+    "entrega": "definir comeÃ§o, movimento e estado final de um plano",
+    "dor": "Uma aÃ§Ã£o sem fim pode continuar girando ou mudando atÃ© o corte. Um ponto de chegada ajuda a revisar o que realmente aconteceu.",
     "antes": "A mochila gira, abre, muda de lugar e mostra todos os bolsos rapidamente.",
-    "depois": "Mãos apoiam a mochila no banco e saem; o objeto termina parado.",
+    "depois": "MÃ£os apoiam a mochila no banco e saem; o objeto termina parado.",
     "campos": [
-      "Início: mochila sustentada pelas mãos",
-      "Ação: apoiar no banco",
-      "Fim: mochila parada, mãos fora do quadro"
+      "InÃ­cio: mochila sustentada pelas mÃ£os",
+      "AÃ§Ã£o: apoiar no banco",
+      "Fim: mochila parada, mÃ£os fora do quadro"
     ],
     "passos": [
-      "Escolha uma ação possível para sua imagem inicial. Descreva como começa e como termina.",
-      "Anote uma duração disponível e reserve uma pausa final. Retire ações que não cabem com clareza.",
-      "Leia o pedido como uma pequena sequência. Marque o que você verificará no início, durante e no fim."
+      "Escolha uma aÃ§Ã£o possÃ­vel para sua imagem inicial. Descreva como comeÃ§a e como termina.",
+      "Anote uma duraÃ§Ã£o disponÃ­vel e reserve uma pausa final. Retire aÃ§Ãµes que nÃ£o cabem com clareza.",
+      "Leia o pedido como uma pequena sequÃªncia. Marque o que vocÃª verificarÃ¡ no inÃ­cio, durante e no fim."
     ],
-    "molde": "Início: <estado observável>\nAção: <um movimento>\nFim: <estado observável>\nCâmera: parada\nDuração disponível: <valor da conta>\nConferência: contato, forma e pausa final",
-    "pronto": "o pedido descreve início, ação e fim, com duração disponível e critério de revisão",
-    "confira": "O estado final correto não apaga deformações ou saltos no meio do movimento.",
-    "calma": "Se a ação tem muitos verbos, escolha apenas um gesto. Você pode montar outra cena depois.",
-    "q": "O vídeo termina certo, mas a mochila atravessa a mão no meio. Como avaliar?",
+    "molde": "InÃ­cio: <estado observÃ¡vel>\nAÃ§Ã£o: <um movimento>\nFim: <estado observÃ¡vel>\nCÃ¢mera: parada\nDuraÃ§Ã£o disponÃ­vel: <valor da conta>\nConferÃªncia: contato, forma e pausa final",
+    "pronto": "o pedido descreve inÃ­cio, aÃ§Ã£o e fim, com duraÃ§Ã£o disponÃ­vel e critÃ©rio de revisÃ£o",
+    "confira": "O estado final correto nÃ£o apaga deformaÃ§Ãµes ou saltos no meio do movimento.",
+    "calma": "Se a aÃ§Ã£o tem muitos verbos, escolha apenas um gesto. VocÃª pode montar outra cena depois.",
+    "q": "O vÃ­deo termina certo, mas a mochila atravessa a mÃ£o no meio. Como avaliar?",
     "opcoes": [
-      "Aumentar a música para disfarçar",
-      "Aprovar só pelo último quadro",
+      "Aumentar a mÃºsica para disfarÃ§ar",
+      "Aprovar sÃ³ pelo Ãºltimo quadro",
       "Revisar o defeito antes de usar o trecho"
     ],
     "correta": 2,
     "observacao": "As duas imagens representam estados de partida e chegada. O caminho entre eles ainda precisa ser gerado e conferido.",
-    "ex1": "Luiza troca cinco ações por um gesto de apoiar a mochila.",
+    "ex1": "Luiza troca cinco aÃ§Ãµes por um gesto de apoiar a mochila.",
     "ex2": "Davi observa o contato com o banco porque esse detalhe muda a credibilidade do produto.",
-    "tarefa": "Escreva uma ação com ponto de chegada",
+    "tarefa": "Escreva uma aÃ§Ã£o com ponto de chegada",
     "resumo": [
-      "Início: mochila sustentada pelas mãos",
-      "Ação: apoiar no banco",
-      "Fim: mochila parada, mãos fora do quadro"
+      "InÃ­cio: mochila sustentada pelas mÃ£os",
+      "AÃ§Ã£o: apoiar no banco",
+      "Fim: mochila parada, mÃ£os fora do quadro"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "O vídeo termina certo, mas a mochila atravessa a mão no meio. Como avaliar?",
+        "O vÃ­deo termina certo, mas a mochila atravessa a mÃ£o no meio. Como avaliar?",
         "Revisar o defeito antes de usar o trecho"
       ],
       [
         "O que conferir antes de seguir?",
-        "O estado final correto não apaga deformações ou saltos no meio do movimento."
+        "O estado final correto nÃ£o apaga deformaÃ§Ãµes ou saltos no meio do movimento."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "o pedido descreve início, ação e fim, com duração disponível e critério de revisão"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "o pedido descreve inÃ­cio, aÃ§Ã£o e fim, com duraÃ§Ã£o disponÃ­vel e critÃ©rio de revisÃ£o"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Teste dois quadros parecidos como início e fim",
-    "entrega": "gerar e revisar uma transição entre duas imagens próprias",
-    "dor": "Duas imagens definem destinos, mas o gerador ainda precisa inventar o caminho. Quanto maior a diferença, mais difícil é preservar uma ação simples.",
+    "titulo": "Teste dois quadros parecidos como inÃ­cio e fim",
+    "entrega": "gerar e revisar uma transiÃ§Ã£o entre duas imagens prÃ³prias",
+    "dor": "Duas imagens definem destinos, mas o gerador ainda precisa inventar o caminho. Quanto maior a diferenÃ§a, mais difÃ­cil Ã© preservar uma aÃ§Ã£o simples.",
     "antes": "Imagem inicial da mochila na loja e final de outra mochila numa montanha.",
-    "depois": "Mesmo objeto e câmera, com pequena mudança de abertura entre os quadros.",
+    "depois": "Mesmo objeto e cÃ¢mera, com pequena mudanÃ§a de abertura entre os quadros.",
     "campos": [
-      "Entradas: duas fotos próprias parecidas",
-      "Pedido: uma transição compatível",
-      "Revisão: extremos e caminho completo"
+      "Entradas: duas fotos prÃ³prias parecidas",
+      "Pedido: uma transiÃ§Ã£o compatÃ­vel",
+      "RevisÃ£o: extremos e caminho completo"
     ],
     "passos": [
-      "Prepare duas fotos próprias com o mesmo enquadramento e uma pequena mudança de estado.",
-      "No recurso de início e fim, adicione as fotos na ordem, descreva a transição e confira custo e duração antes de gerar.",
+      "Prepare duas fotos prÃ³prias com o mesmo enquadramento e uma pequena mudanÃ§a de estado.",
+      "No recurso de inÃ­cio e fim, adicione as fotos na ordem, descreva a transiÃ§Ã£o e confira custo e duraÃ§Ã£o antes de gerar.",
       "Salve o clipe e assista inteiro. Anote se preservou o objeto, chegou ao fim e evitou cortes inesperados."
     ],
-    "molde": "Imagem inicial: <arquivo>\nImagem final: <arquivo>\nPedido: transição suave entre os estados, câmera parada, preservar objeto e fundo.\nModelo/custo: <reais>\nVídeo: <arquivo>\nExtremos/caminho: <observações>\nDecisão: usar / refazer\nExemplo de transição: uma mão abre ligeiramente o zíper da mochila; câmera parada, preservar cor e alças. Adapte à ação visível nas suas imagens.",
+    "molde": "Imagem inicial: <arquivo>\nImagem final: <arquivo>\nPedido: transiÃ§Ã£o suave entre os estados, cÃ¢mera parada, preservar objeto e fundo.\nModelo/custo: <reais>\nVÃ­deo: <arquivo>\nExtremos/caminho: <observaÃ§Ãµes>\nDecisÃ£o: usar / refazer\nExemplo de transiÃ§Ã£o: uma mÃ£o abre ligeiramente o zÃ­per da mochila; cÃ¢mera parada, preservar cor e alÃ§as. Adapte Ã  aÃ§Ã£o visÃ­vel nas suas imagens.",
     "pronto": "um clipe foi salvo e revisado quanto aos extremos e ao movimento entre eles",
-    "confira": "A prática exige o recurso de dois quadros e um vídeo real. Sem acesso, registre pendente.",
-    "calma": "Comece com uma pequena mudança de posição ou abertura. Uma transformação completa pode ficar para um estudo posterior.",
-    "q": "Os extremos parecem certos, mas há um corte inesperado entre eles. Isso comprova ação contínua?",
+    "confira": "A prÃ¡tica exige o recurso de dois quadros e um vÃ­deo real. Sem acesso, registre pendente.",
+    "calma": "Comece com uma pequena mudanÃ§a de posiÃ§Ã£o ou abertura. Uma transformaÃ§Ã£o completa pode ficar para um estudo posterior.",
+    "q": "Os extremos parecem certos, mas hÃ¡ um corte inesperado entre eles. Isso comprova aÃ§Ã£o contÃ­nua?",
     "opcoes": [
       "Sim, basta comparar as miniaturas",
-      "Não, é preciso conferir o caminho",
-      "Sim, se a duração estiver correta"
+      "NÃ£o, Ã© preciso conferir o caminho",
+      "Sim, se a duraÃ§Ã£o estiver correta"
     ],
     "correta": 1,
-    "observacao": "As fotos mostram estados semelhantes, com uma pequena abertura diferente. Elas ilustram a escolha dos extremos, sem provar uma transição.",
-    "ex1": "Luiza apoia o telefone antes das duas fotos para reduzir mudanças de enquadramento.",
-    "ex2": "Davi compara o zíper no início e no fim, depois assiste ao caminho inteiro.",
-    "tarefa": "Teste dois quadros parecidos como início e fim",
+    "observacao": "As fotos mostram estados semelhantes, com uma pequena abertura diferente. Elas ilustram a escolha dos extremos, sem provar uma transiÃ§Ã£o.",
+    "ex1": "Luiza apoia o telefone antes das duas fotos para reduzir mudanÃ§as de enquadramento.",
+    "ex2": "Davi compara o zÃ­per no inÃ­cio e no fim, depois assiste ao caminho inteiro.",
+    "tarefa": "Teste dois quadros parecidos como inÃ­cio e fim",
     "resumo": [
-      "Entradas: duas fotos próprias parecidas",
-      "Pedido: uma transição compatível",
-      "Revisão: extremos e caminho completo"
+      "Entradas: duas fotos prÃ³prias parecidas",
+      "Pedido: uma transiÃ§Ã£o compatÃ­vel",
+      "RevisÃ£o: extremos e caminho completo"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Os extremos parecem certos, mas há um corte inesperado entre eles. Isso comprova ação contínua?",
-        "Não, é preciso conferir o caminho"
+        "Os extremos parecem certos, mas hÃ¡ um corte inesperado entre eles. Isso comprova aÃ§Ã£o contÃ­nua?",
+        "NÃ£o, Ã© preciso conferir o caminho"
       ],
       [
         "O que conferir antes de seguir?",
-        "A prática exige o recurso de dois quadros e um vídeo real. Sem acesso, registre pendente."
+        "A prÃ¡tica exige o recurso de dois quadros e um vÃ­deo real. Sem acesso, registre pendente."
       ],
       [
-        "Qual evidência encerra esta prática?",
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
         "um clipe foi salvo e revisado quanto aos extremos e ao movimento entre eles"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
     "titulo": "Diga o que manter e o que evitar",
-    "entrega": "reescrever um pedido com prioridades e restrições compatíveis",
-    "dor": "Uma lista enorme de proibições pode disputar atenção com a ação principal. A prioridade precisa continuar visível.",
-    "antes": "Câmera parada e órbita completa; mudar o cenário sem alterar o fundo.",
-    "depois": "Aproximação curta, manter mochila e fundo; evitar mudança de cor.",
+    "entrega": "reescrever um pedido com prioridades e restriÃ§Ãµes compatÃ­veis",
+    "dor": "Uma lista enorme de proibiÃ§Ãµes pode disputar atenÃ§Ã£o com a aÃ§Ã£o principal. A prioridade precisa continuar visÃ­vel.",
+    "antes": "CÃ¢mera parada e Ã³rbita completa; mudar o cenÃ¡rio sem alterar o fundo.",
+    "depois": "AproximaÃ§Ã£o curta, manter mochila e fundo; evitar mudanÃ§a de cor.",
     "campos": [
-      "Ação: uma mudança desejada",
-      "Fixos: características observáveis",
-      "Limite: poucas restrições sem conflito"
+      "AÃ§Ã£o: uma mudanÃ§a desejada",
+      "Fixos: caracterÃ­sticas observÃ¡veis",
+      "Limite: poucas restriÃ§Ãµes sem conflito"
     ],
     "passos": [
-      "Copie um pedido seu ou o exemplo contraditório da aula. Sublinhe as ações que se anulam.",
-      "Reescreva com uma ação principal, três características fixas e uma restrição relevante.",
-      "Confira se há campo negativo no modo escolhido. Registre onde usará a restrição, sem afirmar que ela já funcionou."
+      "Copie um pedido seu ou o exemplo contraditÃ³rio da aula. Sublinhe as aÃ§Ãµes que se anulam.",
+      "Reescreva com uma aÃ§Ã£o principal, trÃªs caracterÃ­sticas fixas e uma restriÃ§Ã£o relevante.",
+      "Confira se hÃ¡ campo negativo no modo escolhido. Registre onde usarÃ¡ a restriÃ§Ã£o, sem afirmar que ela jÃ¡ funcionou."
     ],
-    "molde": "Ação: aproximação curta e lenta.\nManter: mochila laranja, alças pretas, fundo da referência.\nEvitar: mudança de cor.\nCampo disponível: normal / negativo\nConflito removido: <qual>\nTeste: ainda pendente",
-    "pronto": "um pedido foi reescrito sem contradição e com prioridade clara",
-    "confira": "A restrição orienta a geração; somente a inspeção comprova se foi respeitada.",
-    "calma": "Leia cada frase e pergunte se ela impede alguma outra. Retire primeiro a contradição mais evidente.",
-    "q": "Qual par de instruções contém uma contradição direta?",
+    "molde": "AÃ§Ã£o: aproximaÃ§Ã£o curta e lenta.\nManter: mochila laranja, alÃ§as pretas, fundo da referÃªncia.\nEvitar: mudanÃ§a de cor.\nCampo disponÃ­vel: normal / negativo\nConflito removido: <qual>\nTeste: ainda pendente",
+    "pronto": "um pedido foi reescrito sem contradiÃ§Ã£o e com prioridade clara",
+    "confira": "A restriÃ§Ã£o orienta a geraÃ§Ã£o; somente a inspeÃ§Ã£o comprova se foi respeitada.",
+    "calma": "Leia cada frase e pergunte se ela impede alguma outra. Retire primeiro a contradiÃ§Ã£o mais evidente.",
+    "q": "Qual par de instruÃ§Ãµes contÃ©m uma contradiÃ§Ã£o direta?",
     "opcoes": [
-      "Câmera parada e órbita completa",
+      "CÃ¢mera parada e Ã³rbita completa",
       "Luz suave e fundo simples",
-      "Câmera parada e objeto imóvel"
+      "CÃ¢mera parada e objeto imÃ³vel"
     ],
     "correta": 0,
-    "observacao": "Os cartões separam objeto, câmera e fundo. A fita descartada representa um efeito desnecessário para este teste.",
-    "ex1": "Luiza corta adjetivos e deixa a aproximação como única mudança.",
-    "ex2": "Davi escolhe preservar as alças e a cor porque são os detalhes que reconhece no produto.",
+    "observacao": "Os cartÃµes separam objeto, cÃ¢mera e fundo. A fita descartada representa um efeito desnecessÃ¡rio para este teste.",
+    "ex1": "Luiza corta adjetivos e deixa a aproximaÃ§Ã£o como Ãºnica mudanÃ§a.",
+    "ex2": "Davi escolhe preservar as alÃ§as e a cor porque sÃ£o os detalhes que reconhece no produto.",
     "tarefa": "Diga o que manter e o que evitar",
     "resumo": [
-      "Ação: uma mudança desejada",
-      "Fixos: características observáveis",
-      "Limite: poucas restrições sem conflito"
+      "AÃ§Ã£o: uma mudanÃ§a desejada",
+      "Fixos: caracterÃ­sticas observÃ¡veis",
+      "Limite: poucas restriÃ§Ãµes sem conflito"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Qual par de instruções contém uma contradição direta?",
-        "Câmera parada e órbita completa"
+        "Qual par de instruÃ§Ãµes contÃ©m uma contradiÃ§Ã£o direta?",
+        "CÃ¢mera parada e Ã³rbita completa"
       ],
       [
         "O que conferir antes de seguir?",
-        "A restrição orienta a geração; somente a inspeção comprova se foi respeitada."
+        "A restriÃ§Ã£o orienta a geraÃ§Ã£o; somente a inspeÃ§Ã£o comprova se foi respeitada."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "um pedido foi reescrito sem contradição e com prioridade clara"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "um pedido foi reescrito sem contradiÃ§Ã£o e com prioridade clara"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Diferencie inversão, aceleração e interpolação",
-    "entrega": "aplicar inversão a uma cópia e avaliar se o efeito faz sentido",
-    "dor": "Mudar o tempo pode criar um efeito interessante, mas não corrige automaticamente uma ação impossível. Primeiro decida qual mudança você quer.",
-    "antes": "Inverter um vídeo falado e esperar corrigir a sincronia da boca.",
-    "depois": "Testar inversão numa ação curta sem fala, comparando a plausibilidade.",
+    "titulo": "Diferencie inversÃ£o, aceleraÃ§Ã£o e interpolaÃ§Ã£o",
+    "entrega": "aplicar inversÃ£o a uma cÃ³pia e avaliar se o efeito faz sentido",
+    "dor": "Mudar o tempo pode criar um efeito interessante, mas nÃ£o corrige automaticamente uma aÃ§Ã£o impossÃ­vel. Primeiro decida qual mudanÃ§a vocÃª quer.",
+    "antes": "Inverter um vÃ­deo falado e esperar corrigir a sincronia da boca.",
+    "depois": "Testar inversÃ£o numa aÃ§Ã£o curta sem fala, comparando a plausibilidade.",
     "campos": [
-      "Inversão: ordem dos quadros ao contrário",
-      "Aceleração: mesma ordem em menos tempo",
-      "Interpolação: quadros intermediários estimados"
+      "InversÃ£o: ordem dos quadros ao contrÃ¡rio",
+      "AceleraÃ§Ã£o: mesma ordem em menos tempo",
+      "InterpolaÃ§Ã£o: quadros intermediÃ¡rios estimados"
     ],
     "passos": [
-      "Separe um clipe próprio curto sem fala ou grave um objeto sendo levantado. Preserve esse arquivo original.",
-      "Abra o CapCut, escolha Novo projeto e adicione o clipe à linha do tempo. Selecione o clipe e procure Reverter ou Reverse. Aguarde o processamento. Em Volume, coloque zero para silenciar.",
-      "Reproduza e compare com o original na galeria. Exporte com outro nome para preservar a origem. Registre o detalhe observado e sua decisão."
+      "Separe um clipe prÃ³prio curto sem fala ou grave um objeto sendo levantado. Preserve esse arquivo original.",
+      "Abra o CapCut, escolha Novo projeto e adicione o clipe Ã  linha do tempo. Selecione o clipe e procure Reverter ou Reverse. Aguarde o processamento. Em Volume, coloque zero para silenciar.",
+      "Reproduza e compare com o original na galeria. Exporte com outro nome para preservar a origem. Registre o detalhe observado e sua decisÃ£o."
     ],
-    "molde": "Arquivo original: <nome>\nCópia invertida: <nome>\nAção normal: <descrever>\nAção invertida: <descrever>\nDetalhe estranho ou natural: <observação>\nDecisão: usar / descartar por <motivo>",
-    "pronto": "uma cópia foi invertida e comparada com o original, com uma decisão registrada",
-    "confira": "Inversão altera a ordem; não cria uma nova ação fisicamente correta por garantia.",
-    "calma": "CapCut é um editor de vídeo. Os rótulos variam entre celular e computador; use o guia oficial abaixo para localizar Reverter. Se o recurso não aparece, mantenha o teste pendente.",
-    "q": "Qual operação estima imagens que não estavam entre os quadros originais?",
+    "molde": "Arquivo original: <nome>\nCÃ³pia invertida: <nome>\nAÃ§Ã£o normal: <descrever>\nAÃ§Ã£o invertida: <descrever>\nDetalhe estranho ou natural: <observaÃ§Ã£o>\nDecisÃ£o: usar / descartar por <motivo>",
+    "pronto": "uma cÃ³pia foi invertida e comparada com o original, com uma decisÃ£o registrada",
+    "confira": "InversÃ£o altera a ordem; nÃ£o cria uma nova aÃ§Ã£o fisicamente correta por garantia.",
+    "calma": "CapCut Ã© um editor de vÃ­deo. Os rÃ³tulos variam entre celular e computador; use o guia oficial abaixo para localizar Reverter. Se o recurso nÃ£o aparece, mantenha o teste pendente.",
+    "q": "Qual operaÃ§Ã£o estima imagens que nÃ£o estavam entre os quadros originais?",
     "opcoes": [
-      "Aceleração simples",
-      "Inversão",
-      "Interpolação"
+      "AceleraÃ§Ã£o simples",
+      "InversÃ£o",
+      "InterpolaÃ§Ã£o"
     ],
     "correta": 2,
-    "observacao": "As tiras usam uma bolsa de mão como exemplo independente de ordem temporal. Não representam a mochila Rota nem resultados de uma geração real.",
-    "ex1": "Luiza compara o tecido na versão invertida antes de aceitar o efeito.",
-    "ex2": "Davi percebe que uma ação reversível pode funcionar, enquanto a fala ao contrário perde sentido.",
-    "tarefa": "Diferencie inversão, aceleração e interpolação",
+    "observacao": "As tiras usam uma bolsa de mÃ£o como exemplo independente de ordem temporal. NÃ£o representam a mochila Rota nem resultados de uma geraÃ§Ã£o real.",
+    "ex1": "Luiza compara o tecido na versÃ£o invertida antes de aceitar o efeito.",
+    "ex2": "Davi percebe que uma aÃ§Ã£o reversÃ­vel pode funcionar, enquanto a fala ao contrÃ¡rio perde sentido.",
+    "tarefa": "Diferencie inversÃ£o, aceleraÃ§Ã£o e interpolaÃ§Ã£o",
     "resumo": [
-      "Inversão: ordem dos quadros ao contrário",
-      "Aceleração: mesma ordem em menos tempo",
-      "Interpolação: quadros intermediários estimados"
+      "InversÃ£o: ordem dos quadros ao contrÃ¡rio",
+      "AceleraÃ§Ã£o: mesma ordem em menos tempo",
+      "InterpolaÃ§Ã£o: quadros intermediÃ¡rios estimados"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Qual operação estima imagens que não estavam entre os quadros originais?",
-        "Interpolação"
+        "Qual operaÃ§Ã£o estima imagens que nÃ£o estavam entre os quadros originais?",
+        "InterpolaÃ§Ã£o"
       ],
       [
         "O que conferir antes de seguir?",
-        "Inversão altera a ordem; não cria uma nova ação fisicamente correta por garantia."
+        "InversÃ£o altera a ordem; nÃ£o cria uma nova aÃ§Ã£o fisicamente correta por garantia."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "uma cópia foi invertida e comparada com o original, com uma decisão registrada"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "uma cÃ³pia foi invertida e comparada com o original, com uma decisÃ£o registrada"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes."
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes."
   },
   {
-    "titulo": "Escolha o caminho da fala e confira os lábios",
-    "entrega": "preparar um teste curto de fala com critérios de sincronização",
-    "dor": "Áudio gerado junto do vídeo e sincronização posterior são caminhos distintos. Saber qual você usa evita prometer um idioma ou uma voz sem conferir.",
-    "antes": "Assumir que qualquer modo fala português porque o pedido está em português.",
+    "titulo": "Escolha o caminho da fala e confira os lÃ¡bios",
+    "entrega": "preparar um teste curto de fala com critÃ©rios de sincronizaÃ§Ã£o",
+    "dor": "Ãudio gerado junto do vÃ­deo e sincronizaÃ§Ã£o posterior sÃ£o caminhos distintos. Saber qual vocÃª usa evita prometer um idioma ou uma voz sem conferir.",
+    "antes": "Assumir que qualquer modo fala portuguÃªs porque o pedido estÃ¡ em portuguÃªs.",
     "depois": "Conferir idioma e recurso, testar uma frase e ouvir o resultado completo.",
     "campos": [
-      "Caminho: áudio nativo ou sincronização posterior",
-      "Material: rosto visível e voz autorizada",
-      "Revisão: palavras, idioma e correspondência da boca"
+      "Caminho: Ã¡udio nativo ou sincronizaÃ§Ã£o posterior",
+      "Material: rosto visÃ­vel e voz autorizada",
+      "RevisÃ£o: palavras, idioma e correspondÃªncia da boca"
     ],
     "passos": [
-      "Escreva uma frase de apresentação neutra e grave com sua voz. Cronometre e retire palavras se passar do tempo do clipe planejado.",
-      "Confira o recurso e idioma na conta. Anote se usará áudio nativo ou sincronização com arquivo enviado.",
-      "Prepare a lista de revisão: frase completa, idioma certo, boca visível e início/fim alinhados. Marque geração pendente até executar a continuação."
+      "Escreva uma frase de apresentaÃ§Ã£o neutra e grave com sua voz. Cronometre e retire palavras se passar do tempo do clipe planejado.",
+      "Confira o recurso e idioma na conta. Anote se usarÃ¡ Ã¡udio nativo ou sincronizaÃ§Ã£o com arquivo enviado.",
+      "Prepare a lista de revisÃ£o: frase completa, idioma certo, boca visÃ­vel e inÃ­cio/fim alinhados. Marque geraÃ§Ã£o pendente atÃ© executar a continuaÃ§Ã£o."
     ],
-    "molde": "Frase: Esta é uma demonstração da mochila Rota.\nVoz: minha / autorizada por <registro>\nDuração gravada: <segundos>\nRecurso e idioma: <confirmar na conta>\nRevisar: frase, idioma, boca e pausas\nSituação: teste planejado / arquivo revisado <nome>",
-    "pronto": "uma fala autorizada foi gravada e o caminho do teste está documentado",
-    "confira": "A preparação não comprova sincronização. Para avaliar, execute o teste e revise áudio e vídeo juntos.",
-    "calma": "Se o recurso não estiver disponível, guarde o áudio e a ficha. A narração fora de cena é outra escolha, mas não equivale a sincronização labial.",
-    "q": "O áudio está claro, mas a boca continua se movendo após a fala. O que registrar?",
+    "molde": "Frase: Esta Ã© uma demonstraÃ§Ã£o da mochila Rota.\nVoz: minha / autorizada por <registro>\nDuraÃ§Ã£o gravada: <segundos>\nRecurso e idioma: <confirmar na conta>\nRevisar: frase, idioma, boca e pausas\nSituaÃ§Ã£o: teste planejado / arquivo revisado <nome>",
+    "pronto": "uma fala autorizada foi gravada e o caminho do teste estÃ¡ documentado",
+    "confira": "A preparaÃ§Ã£o nÃ£o comprova sincronizaÃ§Ã£o. Para avaliar, execute o teste e revise Ã¡udio e vÃ­deo juntos.",
+    "calma": "Se o recurso nÃ£o estiver disponÃ­vel, guarde o Ã¡udio e a ficha. A narraÃ§Ã£o fora de cena Ã© outra escolha, mas nÃ£o equivale a sincronizaÃ§Ã£o labial.",
+    "q": "O Ã¡udio estÃ¡ claro, mas a boca continua se movendo apÃ³s a fala. O que registrar?",
     "opcoes": [
       "Sincronia aprovada",
       "Desalinhamento no fim da frase",
       "Problema resolvido pela legenda"
     ],
     "correta": 1,
-    "observacao": "O rosto está visível e há uma gravação sugerida na tela. A imagem parada não demonstra sincronização de lábios.",
+    "observacao": "O rosto estÃ¡ visÃ­vel e hÃ¡ uma gravaÃ§Ã£o sugerida na tela. A imagem parada nÃ£o demonstra sincronizaÃ§Ã£o de lÃ¡bios.",
     "ex1": "Luiza grava uma frase curta para isolar o teste de sincronia.",
-    "ex2": "Davi verifica as palavras e o idioma, além da aparência de quem fala.",
-    "tarefa": "Escolha o caminho da fala e confira os lábios",
+    "ex2": "Davi verifica as palavras e o idioma, alÃ©m da aparÃªncia de quem fala.",
+    "tarefa": "Escolha o caminho da fala e confira os lÃ¡bios",
     "resumo": [
-      "Caminho: áudio nativo ou sincronização posterior",
-      "Material: rosto visível e voz autorizada",
-      "Revisão: palavras, idioma e correspondência da boca"
+      "Caminho: Ã¡udio nativo ou sincronizaÃ§Ã£o posterior",
+      "Material: rosto visÃ­vel e voz autorizada",
+      "RevisÃ£o: palavras, idioma e correspondÃªncia da boca"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "O áudio está claro, mas a boca continua se movendo após a fala. O que registrar?",
+        "O Ã¡udio estÃ¡ claro, mas a boca continua se movendo apÃ³s a fala. O que registrar?",
         "Desalinhamento no fim da frase"
       ],
       [
         "O que conferir antes de seguir?",
-        "A preparação não comprova sincronização. Para avaliar, execute o teste e revise áudio e vídeo juntos."
+        "A preparaÃ§Ã£o nÃ£o comprova sincronizaÃ§Ã£o. Para avaliar, execute o teste e revise Ã¡udio e vÃ­deo juntos."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "uma fala autorizada foi gravada e o caminho do teste está documentado"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "uma fala autorizada foi gravada e o caminho do teste estÃ¡ documentado"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Monte um elemento com referências coerentes",
+    "titulo": "Monte um elemento com referÃªncias coerentes",
     "entrega": "criar e conferir um elemento de objeto na biblioteca",
-    "dor": "Repetir o nome do produto não mostra suas laterais. Uma biblioteca de referências pode reunir detalhes que faltam numa única foto.",
+    "dor": "Repetir o nome do produto nÃ£o mostra suas laterais. Uma biblioteca de referÃªncias pode reunir detalhes que faltam numa Ãºnica foto.",
     "antes": "Criar um elemento misturando fotos de mochilas com bolsos diferentes.",
-    "depois": "Usar frente e lateral do mesmo objeto, conferir a descrição e salvar.",
+    "depois": "Usar frente e lateral do mesmo objeto, conferir a descriÃ§Ã£o e salvar.",
     "campos": [
-      "Referências: mesmo objeto em ângulos diferentes",
+      "ReferÃªncias: mesmo objeto em Ã¢ngulos diferentes",
       "Biblioteca: elemento salvo e reaberto",
-      "Uso: selecionar o vínculo na interface"
+      "Uso: selecionar o vÃ­nculo na interface"
     ],
     "passos": [
-      "Faça duas fotos próprias do mesmo objeto, uma frontal e outra lateral, com detalhes visíveis.",
-      "Na biblioteca disponível, crie o elemento com essas imagens. Nomeie e corrija qualquer descrição inventada.",
-      "Salve, reabra e confira as duas referências. Anote o nome e o teste de uso que fará depois."
+      "FaÃ§a duas fotos prÃ³prias do mesmo objeto, uma frontal e outra lateral, com detalhes visÃ­veis.",
+      "Na biblioteca disponÃ­vel, crie o elemento com essas imagens. Nomeie e corrija qualquer descriÃ§Ã£o inventada.",
+      "Salve, reabra e confira as duas referÃªncias. Anote o nome e o teste de uso que farÃ¡ depois."
     ],
-    "molde": "Elemento: Rota-objeto\nImagem principal: <arquivo>\nComplementar: <arquivo>\nDescrição conferida: <forma e detalhes>\nFicha reaberta: <sim ou pendente>\nTeste posterior: câmera parada com referência vinculada",
-    "pronto": "um elemento foi salvo e reaberto com referências coerentes e descrição conferida",
-    "confira": "Um nome digitado não substitui a seleção do elemento na interface.",
-    "calma": "Se criar o elemento exigir um recurso indisponível, guarde as fotos e deixe a prática pendente. Não registre vínculo que não existe.",
-    "q": "As duas fotos mostram bolsos diferentes porque são produtos distintos. Como proceder?",
+    "molde": "Elemento: Rota-objeto\nImagem principal: <arquivo>\nComplementar: <arquivo>\nDescriÃ§Ã£o conferida: <forma e detalhes>\nFicha reaberta: <sim ou pendente>\nTeste posterior: cÃ¢mera parada com referÃªncia vinculada",
+    "pronto": "um elemento foi salvo e reaberto com referÃªncias coerentes e descriÃ§Ã£o conferida",
+    "confira": "Um nome digitado nÃ£o substitui a seleÃ§Ã£o do elemento na interface.",
+    "calma": "Se criar o elemento exigir um recurso indisponÃ­vel, guarde as fotos e deixe a prÃ¡tica pendente. NÃ£o registre vÃ­nculo que nÃ£o existe.",
+    "q": "As duas fotos mostram bolsos diferentes porque sÃ£o produtos distintos. Como proceder?",
     "opcoes": [
       "Trocar por fotos do mesmo objeto",
-      "Esconder a diferença na descrição",
+      "Esconder a diferenÃ§a na descriÃ§Ã£o",
       "Misturar para dar variedade"
     ],
     "correta": 0,
-    "observacao": "Os quatro ângulos ilustram a função das referências. Para um produto real, use fotos próprias do mesmo exemplar.",
-    "ex1": "Luiza revisa as imagens sugeridas antes de aceitar uma lateral automática.",
-    "ex2": "Davi remove uma foto de outro modelo de mochila para não misturar bolsos.",
-    "tarefa": "Monte um elemento com referências coerentes",
+    "observacao": "Os quatro Ã¢ngulos ilustram a funÃ§Ã£o das referÃªncias. Para um produto real, use fotos prÃ³prias do mesmo exemplar.",
+    "ex1": "Luiza revisa as imagens sugeridas antes de aceitar uma lateral automÃ¡tica.",
+    "ex2": "Davi remove uma foto de outro modelo de mochila para nÃ£o misturar bolsos.",
+    "tarefa": "Monte um elemento com referÃªncias coerentes",
     "resumo": [
-      "Referências: mesmo objeto em ângulos diferentes",
+      "ReferÃªncias: mesmo objeto em Ã¢ngulos diferentes",
       "Biblioteca: elemento salvo e reaberto",
-      "Uso: selecionar o vínculo na interface"
+      "Uso: selecionar o vÃ­nculo na interface"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "As duas fotos mostram bolsos diferentes porque são produtos distintos. Como proceder?",
+        "As duas fotos mostram bolsos diferentes porque sÃ£o produtos distintos. Como proceder?",
         "Trocar por fotos do mesmo objeto"
       ],
       [
         "O que conferir antes de seguir?",
-        "Um nome digitado não substitui a seleção do elemento na interface."
+        "Um nome digitado nÃ£o substitui a seleÃ§Ã£o do elemento na interface."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "um elemento foi salvo e reaberto com referências coerentes e descrição conferida"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "um elemento foi salvo e reaberto com referÃªncias coerentes e descriÃ§Ã£o conferida"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Dê uma função a cada referência no Omni",
-    "entrega": "planejar uma edição com referências vinculadas e limite claro",
-    "dor": "Várias imagens sem função podem disputar o resultado. Dizer qual fornece o produto, o cenário e o movimento reduz a ambiguidade.",
-    "antes": "Anexar três fotos e pedir melhore tudo, sem indicar o papel de cada uma.",
-    "depois": "Vincular produto e cenário; pedir somente a troca do fundo.",
+    "titulo": "DÃª uma funÃ§Ã£o a cada referÃªncia no Omni",
+    "entrega": "planejar uma ediÃ§Ã£o com referÃªncias vinculadas e limite claro",
+    "dor": "VÃ¡rias imagens sem funÃ§Ã£o podem disputar o resultado. Dizer qual fornece o produto, o cenÃ¡rio e o movimento reduz a ambiguidade.",
+    "antes": "Anexar trÃªs fotos e pedir melhore tudo, sem indicar o papel de cada uma.",
+    "depois": "Vincular produto e cenÃ¡rio; pedir somente a troca do fundo.",
     "campos": [
-      "Produto: referência da mochila",
-      "Ambiente: referência do novo cenário",
+      "Produto: referÃªncia da mochila",
+      "Ambiente: referÃªncia do novo cenÃ¡rio",
       "Preservar: objeto, gesto e enquadramento"
     ],
     "passos": [
-      "Escolha um vídeo próprio curto e uma imagem própria do cenário desejado. Anote a função de cada arquivo.",
-      "No modo compatível, localize os arquivos e referências disponíveis. Copie os nomes reais que a interface apresenta. Não gere ainda.",
-      "Escreva a edição usando esses vínculos e três critérios de preservação. Registre o custo previsto e a situação do acesso."
+      "Escolha um vÃ­deo prÃ³prio curto e uma imagem prÃ³pria do cenÃ¡rio desejado. Anote a funÃ§Ã£o de cada arquivo.",
+      "No modo compatÃ­vel, localize os arquivos e referÃªncias disponÃ­veis. Copie os nomes reais que a interface apresenta. NÃ£o gere ainda.",
+      "Escreva a ediÃ§Ã£o usando esses vÃ­nculos e trÃªs critÃ©rios de preservaÃ§Ã£o. Registre o custo previsto e a situaÃ§Ã£o do acesso."
     ],
-    "molde": "Vídeo de origem: <arquivo e referência da interface>\nCenário: <arquivo e referência da interface>\nPedido: trocar somente o fundo pelo cenário vinculado; preservar mochila, gesto e enquadramento do vídeo.\nCusto previsto: <real>\nSituação: planejado / teste pendente",
-    "pronto": "um pedido de edição identifica cada referência, a mudança e os limites",
-    "confira": "Compare original e resultado em movimento. Um fundo correto não comprova que o restante foi preservado.",
-    "calma": "Se não tem vídeo próprio, retome o clipe da aula 6 ou outro autorizado. Para representar um objeto real, preserve sua referência original.",
-    "q": "O fundo ficou correto, mas a edição trocou a mochila. Qual critério falhou?",
+    "molde": "VÃ­deo de origem: <arquivo e referÃªncia da interface>\nCenÃ¡rio: <arquivo e referÃªncia da interface>\nPedido: trocar somente o fundo pelo cenÃ¡rio vinculado; preservar mochila, gesto e enquadramento do vÃ­deo.\nCusto previsto: <real>\nSituaÃ§Ã£o: planejado / teste pendente",
+    "pronto": "um pedido de ediÃ§Ã£o identifica cada referÃªncia, a mudanÃ§a e os limites",
+    "confira": "Compare original e resultado em movimento. Um fundo correto nÃ£o comprova que o restante foi preservado.",
+    "calma": "Se nÃ£o tem vÃ­deo prÃ³prio, retome o clipe da aula 6 ou outro autorizado. Para representar um objeto real, preserve sua referÃªncia original.",
+    "q": "O fundo ficou correto, mas a ediÃ§Ã£o trocou a mochila. Qual critÃ©rio falhou?",
     "opcoes": [
-      "Duração da fila de geração",
-      "Preservação do objeto",
-      "Escolha da cor do cenário"
+      "DuraÃ§Ã£o da fila de geraÃ§Ã£o",
+      "PreservaÃ§Ã£o do objeto",
+      "Escolha da cor do cenÃ¡rio"
     ],
     "correta": 1,
-    "observacao": "As fotos separam produto e ambientes possíveis. São materiais de planejamento; nenhuma edição de vídeo é demonstrada nesta imagem.",
-    "ex1": "Luiza atribui uma função a cada arquivo antes de escrever a alteração.",
-    "ex2": "Davi confere o bolso e as alças no resultado, além do novo cenário.",
-    "tarefa": "Dê uma função a cada referência no Omni",
+    "observacao": "As fotos separam produto e ambientes possÃ­veis. SÃ£o materiais de planejamento; nenhuma ediÃ§Ã£o de vÃ­deo Ã© demonstrada nesta imagem.",
+    "ex1": "Luiza atribui uma funÃ§Ã£o a cada arquivo antes de escrever a alteraÃ§Ã£o.",
+    "ex2": "Davi confere o bolso e as alÃ§as no resultado, alÃ©m do novo cenÃ¡rio.",
+    "tarefa": "DÃª uma funÃ§Ã£o a cada referÃªncia no Omni",
     "resumo": [
-      "Produto: referência da mochila",
-      "Ambiente: referência do novo cenário",
+      "Produto: referÃªncia da mochila",
+      "Ambiente: referÃªncia do novo cenÃ¡rio",
       "Preservar: objeto, gesto e enquadramento"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "O fundo ficou correto, mas a edição trocou a mochila. Qual critério falhou?",
-        "Preservação do objeto"
+        "O fundo ficou correto, mas a ediÃ§Ã£o trocou a mochila. Qual critÃ©rio falhou?",
+        "PreservaÃ§Ã£o do objeto"
       ],
       [
         "O que conferir antes de seguir?",
-        "Compare original e resultado em movimento. Um fundo correto não comprova que o restante foi preservado."
+        "Compare original e resultado em movimento. Um fundo correto nÃ£o comprova que o restante foi preservado."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "um pedido de edição identifica cada referência, a mudança e os limites"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "um pedido de ediÃ§Ã£o identifica cada referÃªncia, a mudanÃ§a e os limites"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Prepare uma referência de movimento compatível",
-    "entrega": "gravar e revisar uma referência curta de gesto",
-    "dor": "Copiar um gesto exige enxergar o corpo que o executa. Cortes e partes escondidas podem dificultar a transferência.",
-    "antes": "Vídeo com vários cortes, dois atores e mãos fora do quadro.",
-    "depois": "Um gesto curto, uma pessoa visível e enquadramento compatível com a imagem.",
+    "titulo": "Prepare uma referÃªncia de movimento compatÃ­vel",
+    "entrega": "gravar e revisar uma referÃªncia curta de gesto",
+    "dor": "Copiar um gesto exige enxergar o corpo que o executa. Cortes e partes escondidas podem dificultar a transferÃªncia.",
+    "antes": "VÃ­deo com vÃ¡rios cortes, dois atores e mÃ£os fora do quadro.",
+    "depois": "Um gesto curto, uma pessoa visÃ­vel e enquadramento compatÃ­vel com a imagem.",
     "campos": [
-      "Ação: aceno curto em plano contínuo",
-      "Imagem: enquadramento compatível",
-      "Revisão: corpo visível e movimento moderado"
+      "AÃ§Ã£o: aceno curto em plano contÃ­nuo",
+      "Imagem: enquadramento compatÃ­vel",
+      "RevisÃ£o: corpo visÃ­vel e movimento moderado"
     ],
     "passos": [
-      "Apoie o celular e grave a si mesmo fazendo um aceno curto, sem cortes, deixando cabeça e mãos visíveis.",
-      "Assista e confira cabeça e mãos durante todo o gesto. Se escolheu corpo inteiro, confira também as pernas. Separe uma foto autorizada com o mesmo enquadramento.",
-      "Confira os requisitos do modo na conta e registre arquivos, orientação e teste planejado. Não marque geração como concluída nesta preparação."
+      "Apoie o celular e grave a si mesmo fazendo um aceno curto, sem cortes, deixando cabeÃ§a e mÃ£os visÃ­veis.",
+      "Assista e confira cabeÃ§a e mÃ£os durante todo o gesto. Se escolheu corpo inteiro, confira tambÃ©m as pernas. Separe uma foto autorizada com o mesmo enquadramento.",
+      "Confira os requisitos do modo na conta e registre arquivos, orientaÃ§Ã£o e teste planejado. NÃ£o marque geraÃ§Ã£o como concluÃ­da nesta preparaÃ§Ã£o."
     ],
-    "molde": "Vídeo de ação: <arquivo próprio>\nImagem de personagem: <arquivo autorizado>\nEnquadramento: corpo inteiro / meio corpo\nCabeça e mãos visíveis: <conferir>\nOrientação disponível: <copiar da conta>\nSituação: referência pronta / refazer",
-    "pronto": "uma gravação de gesto e uma imagem compatível foram conferidas",
-    "confira": "Vínculo facial não garante roupa, acessórios ou corpo idênticos; revise cada aspecto necessário.",
-    "calma": "Meio corpo é válido quando cabeça e mãos ficam visíveis durante o gesto. No teste de corpo inteiro, inclua também as pernas. Use a mesma escolha na foto e no vídeo.",
-    "q": "O vídeo mostra corpo inteiro, mas a foto corta braços e pernas. O que ajustar?",
+    "molde": "VÃ­deo de aÃ§Ã£o: <arquivo prÃ³prio>\nImagem de personagem: <arquivo autorizado>\nEnquadramento: corpo inteiro / meio corpo\nCabeÃ§a e mÃ£os visÃ­veis: <conferir>\nOrientaÃ§Ã£o disponÃ­vel: <copiar da conta>\nSituaÃ§Ã£o: referÃªncia pronta / refazer",
+    "pronto": "uma gravaÃ§Ã£o de gesto e uma imagem compatÃ­vel foram conferidas",
+    "confira": "VÃ­nculo facial nÃ£o garante roupa, acessÃ³rios ou corpo idÃªnticos; revise cada aspecto necessÃ¡rio.",
+    "calma": "Meio corpo Ã© vÃ¡lido quando cabeÃ§a e mÃ£os ficam visÃ­veis durante o gesto. No teste de corpo inteiro, inclua tambÃ©m as pernas. Use a mesma escolha na foto e no vÃ­deo.",
+    "q": "O vÃ­deo mostra corpo inteiro, mas a foto corta braÃ§os e pernas. O que ajustar?",
     "opcoes": [
       "A cor do fundo apenas",
       "A compatibilidade dos enquadramentos",
-      "O volume da gravação apenas"
+      "O volume da gravaÃ§Ã£o apenas"
     ],
     "correta": 1,
-    "observacao": "Os dois personagens ilustram uma pose semelhante em aparências diferentes. Não são resultado de uma transferência executada.",
-    "ex1": "Luiza grava um plano contínuo para evitar que o modelo precise interpretar cortes.",
+    "observacao": "Os dois personagens ilustram uma pose semelhante em aparÃªncias diferentes. NÃ£o sÃ£o resultado de uma transferÃªncia executada.",
+    "ex1": "Luiza grava um plano contÃ­nuo para evitar que o modelo precise interpretar cortes.",
     "ex2": "Davi verifica se o movimento cabe no quadro antes de autorizar um teste.",
-    "tarefa": "Prepare uma referência de movimento compatível",
+    "tarefa": "Prepare uma referÃªncia de movimento compatÃ­vel",
     "resumo": [
-      "Ação: aceno curto em plano contínuo",
-      "Imagem: enquadramento compatível",
-      "Revisão: corpo visível e movimento moderado"
+      "AÃ§Ã£o: aceno curto em plano contÃ­nuo",
+      "Imagem: enquadramento compatÃ­vel",
+      "RevisÃ£o: corpo visÃ­vel e movimento moderado"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "O vídeo mostra corpo inteiro, mas a foto corta braços e pernas. O que ajustar?",
+        "O vÃ­deo mostra corpo inteiro, mas a foto corta braÃ§os e pernas. O que ajustar?",
         "A compatibilidade dos enquadramentos"
       ],
       [
         "O que conferir antes de seguir?",
-        "Vínculo facial não garante roupa, acessórios ou corpo idênticos; revise cada aspecto necessário."
+        "VÃ­nculo facial nÃ£o garante roupa, acessÃ³rios ou corpo idÃªnticos; revise cada aspecto necessÃ¡rio."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "uma gravação de gesto e uma imagem compatível foram conferidas"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "uma gravaÃ§Ã£o de gesto e uma imagem compatÃ­vel foram conferidas"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Planeje e teste uma sequência Multi-Shot",
-    "entrega": "testar uma sequência curta com três planos definidos",
-    "dor": "Uma sequência funciona quando cada plano acrescenta algo. Pedir vários cortes sem definir a função de cada cena deixa a história ao acaso.",
-    "antes": "Três planos bonitos sem função, duração nem detalhe fixo.",
-    "depois": "Apresentação, detalhe e encerramento com a mesma mochila e duração conferida.",
+    "titulo": "Planeje e teste uma sequÃªncia Multi-Shot",
+    "entrega": "testar uma sequÃªncia curta com trÃªs planos definidos",
+    "dor": "Uma sequÃªncia funciona quando cada plano acrescenta algo. Pedir vÃ¡rios cortes sem definir a funÃ§Ã£o de cada cena deixa a histÃ³ria ao acaso.",
+    "antes": "TrÃªs planos bonitos sem funÃ§Ã£o, duraÃ§Ã£o nem detalhe fixo.",
+    "depois": "ApresentaÃ§Ã£o, detalhe e encerramento com a mesma mochila e duraÃ§Ã£o conferida.",
     "campos": [
       "Plano 1: mochila inteira sobre banco",
-      "Plano 2: detalhe do zíper visível",
+      "Plano 2: detalhe do zÃ­per visÃ­vel",
       "Plano 3: objeto inteiro para encerrar"
     ],
     "passos": [
-      "Prepare a imagem própria e três descrições curtas. Divida o tempo entre os planos e confira a soma na configuração disponível.",
-      "No modo com Multi-Shot, configure a sequência e confira custo e teto. Inicie uma tentativa apenas se o acesso permitir.",
+      "Prepare a imagem prÃ³pria e trÃªs descriÃ§Ãµes curtas. Divida o tempo entre os planos e confira a soma na configuraÃ§Ã£o disponÃ­vel.",
+      "No modo com Multi-Shot, configure a sequÃªncia e confira custo e teto. Inicie uma tentativa apenas se o acesso permitir.",
       "Quando terminar, salve e confira ordem, cortes e detalhes da mochila. Registre aprovado, corrigir ou pendente com o nome do arquivo."
     ],
-    "molde": "Entrada: <referência própria>\nPlano 1: mostrar mochila inteira; <segundos>\nPlano 2: aproximar do zíper visível; <segundos>\nPlano 3: mostrar mochila inteira; <segundos>\nTotal: <soma aceita na conta>\nFixos: mochila, luz e cenário\nArquivo e revisão: <preencher após gerar>",
-    "pronto": "uma sequência gerada foi salva e revisada",
-    "confira": "Confira cada corte e o enquadramento. O terceiro cartão ilustrado corta a mochila e acrescenta uma mão; ele precisa ser corrigido para cumprir o plano.",
-    "calma": "As filas ficam fora dos dez minutos ativos. Sem Multi-Shot na conta, guarde os cartões e marque a geração pendente.",
+    "molde": "Entrada: <referÃªncia prÃ³pria>\nPlano 1: mostrar mochila inteira; <segundos>\nPlano 2: aproximar do zÃ­per visÃ­vel; <segundos>\nPlano 3: mostrar mochila inteira; <segundos>\nTotal: <soma aceita na conta>\nFixos: mochila, luz e cenÃ¡rio\nArquivo e revisÃ£o: <preencher apÃ³s gerar>",
+    "pronto": "uma sequÃªncia gerada foi salva e revisada",
+    "confira": "Confira cada corte e o enquadramento. O terceiro cartÃ£o ilustrado corta a mochila e acrescenta uma mÃ£o; ele precisa ser corrigido para cumprir o plano.",
+    "calma": "As filas ficam fora dos dez minutos ativos. Sem Multi-Shot na conta, guarde os cartÃµes e marque a geraÃ§Ã£o pendente.",
     "q": "O segundo plano mostra outro bolso. O que fazer antes de aprovar?",
     "opcoes": [
       "Revisar a continuidade do produto",
-      "Trocar somente a música do vídeo",
+      "Trocar somente a mÃºsica do vÃ­deo",
       "Ignorar porque o corte ficou bonito"
     ],
     "correta": 0,
-    "observacao": "Os cartões são propostas ilustradas, não frames de vídeo. O terceiro ainda reprova o plano: corta a base da mochila e acrescenta uma mão. Reenquadre o objeto inteiro e retire a ação extra antes de aprovar.",
-    "ex1": "Luiza atribui uma função a cada plano antes de abrir a configuração.",
-    "ex2": "Davi compara os bolsos depois do corte para não divulgar outro produto.",
-    "tarefa": "Planeje e teste uma sequência Multi-Shot",
+    "observacao": "Os cartÃµes sÃ£o propostas ilustradas, nÃ£o frames de vÃ­deo. O terceiro ainda reprova o plano: corta a base da mochila e acrescenta uma mÃ£o. Reenquadre o objeto inteiro e retire a aÃ§Ã£o extra antes de aprovar.",
+    "ex1": "Luiza atribui uma funÃ§Ã£o a cada plano antes de abrir a configuraÃ§Ã£o.",
+    "ex2": "Davi compara os bolsos depois do corte para nÃ£o divulgar outro produto.",
+    "tarefa": "Planeje e teste uma sequÃªncia Multi-Shot",
     "resumo": [
       "Plano 1: mochila inteira sobre banco",
-      "Plano 2: detalhe do zíper visível",
+      "Plano 2: detalhe do zÃ­per visÃ­vel",
       "Plano 3: objeto inteiro para encerrar"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas ficam fora desse tempo. Sem acesso, registre o motivo e mantenha a prática pendente.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas ficam fora desse tempo. Sem acesso, registre o motivo e mantenha a prÃ¡tica pendente.",
     "cartoes": [
       [
         "O segundo plano mostra outro bolso. O que fazer antes de aprovar?",
@@ -685,122 +685,122 @@
       ],
       [
         "O que conferir antes de seguir?",
-        "Confira cada corte e o enquadramento. O terceiro cartão ilustrado corta a mochila e acrescenta uma mão; ele precisa ser corrigido para cumprir o plano."
+        "Confira cada corte e o enquadramento. O terceiro cartÃ£o ilustrado corta a mochila e acrescenta uma mÃ£o; ele precisa ser corrigido para cumprir o plano."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "uma sequência gerada foi salva e revisada"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "uma sequÃªncia gerada foi salva e revisada"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Construa a passagem para o próximo plano",
-    "entrega": "preparar uma continuação e critérios de continuidade",
-    "dor": "Uma cena isolada pode funcionar e ainda combinar mal com a seguinte. A passagem precisa manter o que ajuda o público a entender a ação.",
-    "antes": "Pedir continue sem indicar o arquivo nem a situação final.",
-    "depois": "Vincular o vídeo ou quadro final e descrever o próximo gesto com detalhes fixos.",
+    "titulo": "Construa a passagem para o prÃ³ximo plano",
+    "entrega": "preparar uma continuaÃ§Ã£o e critÃ©rios de continuidade",
+    "dor": "Uma cena isolada pode funcionar e ainda combinar mal com a seguinte. A passagem precisa manter o que ajuda o pÃºblico a entender a aÃ§Ã£o.",
+    "antes": "Pedir continue sem indicar o arquivo nem a situaÃ§Ã£o final.",
+    "depois": "Vincular o vÃ­deo ou quadro final e descrever o prÃ³ximo gesto com detalhes fixos.",
     "campos": [
-      "Origem: arquivo próprio e último instante utilizável",
-      "Continuidade: posição, luz e gesto",
-      "Método: quadro inicial ou vídeo vinculado"
+      "Origem: arquivo prÃ³prio e Ãºltimo instante utilizÃ¡vel",
+      "Continuidade: posiÃ§Ã£o, luz e gesto",
+      "MÃ©todo: quadro inicial ou vÃ­deo vinculado"
     ],
     "passos": [
-      "Abra um clipe próprio revisado. Pause no fim e anote a posição do objeto, a luz e a ação em andamento.",
-      "Separe um quadro limpo ou prepare o vínculo do vídeo no modo disponível. Identifique qual método está usando.",
-      "Escreva o próximo plano e uma alternativa de plano anterior. Registre três critérios de encaixe para testar na continuação."
+      "Abra um clipe prÃ³prio revisado. Pause no fim e anote a posiÃ§Ã£o do objeto, a luz e a aÃ§Ã£o em andamento.",
+      "Separe um quadro limpo ou prepare o vÃ­nculo do vÃ­deo no modo disponÃ­vel. Identifique qual mÃ©todo estÃ¡ usando.",
+      "Escreva o prÃ³ximo plano e uma alternativa de plano anterior. Registre trÃªs critÃ©rios de encaixe para testar na continuaÃ§Ã£o."
     ],
-    "molde": "Origem: <arquivo próprio>\nMétodo: quadro inicial / vídeo vinculado\nVínculo real: <arquivo ou identificador>\nPróximo plano: a mão termina de fechar o zíper e sai do quadro.\nPlano anterior: a mão aproxima-se do zíper.\nConferir: posição, direção da luz e continuidade do gesto\nSituação: planejado / testado com arquivos",
-    "pronto": "um plano de continuação identifica a referência, o método e três critérios de encaixe",
-    "confira": "Assista ao final de um clipe e ao início do outro em sequência; imagens isoladas não comprovam o encaixe.",
-    "calma": "Sem vídeo próprio revisado, retome a geração anterior. Você pode escrever a intenção agora, mas a referência e o teste ficam pendentes.",
-    "q": "Você usou uma imagem do fim como entrada. Como registrar o método?",
+    "molde": "Origem: <arquivo prÃ³prio>\nMÃ©todo: quadro inicial / vÃ­deo vinculado\nVÃ­nculo real: <arquivo ou identificador>\nPrÃ³ximo plano: a mÃ£o termina de fechar o zÃ­per e sai do quadro.\nPlano anterior: a mÃ£o aproxima-se do zÃ­per.\nConferir: posiÃ§Ã£o, direÃ§Ã£o da luz e continuidade do gesto\nSituaÃ§Ã£o: planejado / testado com arquivos",
+    "pronto": "um plano de continuaÃ§Ã£o identifica a referÃªncia, o mÃ©todo e trÃªs critÃ©rios de encaixe",
+    "confira": "Assista ao final de um clipe e ao inÃ­cio do outro em sequÃªncia; imagens isoladas nÃ£o comprovam o encaixe.",
+    "calma": "Sem vÃ­deo prÃ³prio revisado, retome a geraÃ§Ã£o anterior. VocÃª pode escrever a intenÃ§Ã£o agora, mas a referÃªncia e o teste ficam pendentes.",
+    "q": "VocÃª usou uma imagem do fim como entrada. Como registrar o mÃ©todo?",
     "opcoes": [
-      "Edição automática de dois vídeos",
-      "Referência de vídeo completa",
-      "Imagem para vídeo com quadro final"
+      "EdiÃ§Ã£o automÃ¡tica de dois vÃ­deos",
+      "ReferÃªncia de vÃ­deo completa",
+      "Imagem para vÃ­deo com quadro final"
     ],
     "correta": 2,
-    "observacao": "Os quadros semelhantes representam a passagem planejada. A linha do tempo é um esquema, não uma captura de um editor real.",
-    "ex1": "Luiza escreve o estado do gesto antes de planejar a continuação.",
-    "ex2": "Davi confere se a mochila mantém tamanho e posição na passagem.",
-    "tarefa": "Construa a passagem para o próximo plano",
+    "observacao": "Os quadros semelhantes representam a passagem planejada. A linha do tempo Ã© um esquema, nÃ£o uma captura de um editor real.",
+    "ex1": "Luiza escreve o estado do gesto antes de planejar a continuaÃ§Ã£o.",
+    "ex2": "Davi confere se a mochila mantÃ©m tamanho e posiÃ§Ã£o na passagem.",
+    "tarefa": "Construa a passagem para o prÃ³ximo plano",
     "resumo": [
-      "Origem: arquivo próprio e último instante utilizável",
-      "Continuidade: posição, luz e gesto",
-      "Método: quadro inicial ou vídeo vinculado"
+      "Origem: arquivo prÃ³prio e Ãºltimo instante utilizÃ¡vel",
+      "Continuidade: posiÃ§Ã£o, luz e gesto",
+      "MÃ©todo: quadro inicial ou vÃ­deo vinculado"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "Você usou uma imagem do fim como entrada. Como registrar o método?",
-        "Imagem para vídeo com quadro final"
+        "VocÃª usou uma imagem do fim como entrada. Como registrar o mÃ©todo?",
+        "Imagem para vÃ­deo com quadro final"
       ],
       [
         "O que conferir antes de seguir?",
-        "Assista ao final de um clipe e ao início do outro em sequência; imagens isoladas não comprovam o encaixe."
+        "Assista ao final de um clipe e ao inÃ­cio do outro em sequÃªncia; imagens isoladas nÃ£o comprovam o encaixe."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "um plano de continuação identifica a referência, o método e três critérios de encaixe"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "um plano de continuaÃ§Ã£o identifica a referÃªncia, o mÃ©todo e trÃªs critÃ©rios de encaixe"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   },
   {
-    "titulo": "Organize o laboratório e entregue a sequência",
-    "entrega": "auditar os arquivos e decidir o que está pronto ou pendente",
-    "dor": "Um conjunto de prompts não é um portfólio de vídeos. A entrega precisa mostrar o que foi gerado, revisto e aprendido.",
-    "antes": "Pasta cheia de versões sem saber qual foi aprovada ou quanto custou.",
-    "depois": "Tabela de testes, sequência revisada e pendências claramente registradas.",
+    "titulo": "Organize o laboratÃ³rio e entregue a sequÃªncia",
+    "entrega": "auditar os arquivos e decidir o que estÃ¡ pronto ou pendente",
+    "dor": "Um conjunto de prompts nÃ£o Ã© um portfÃ³lio de vÃ­deos. A entrega precisa mostrar o que foi gerado, revisto e aprendido.",
+    "antes": "Pasta cheia de versÃµes sem saber qual foi aprovada ou quanto custou.",
+    "depois": "Tabela de testes, sequÃªncia revisada e pendÃªncias claramente registradas.",
     "campos": [
-      "Registro: configuração, custo e arquivo por teste",
-      "Entrega: sequência curta revisada",
+      "Registro: configuraÃ§Ã£o, custo e arquivo por teste",
+      "Entrega: sequÃªncia curta revisada",
       "Limites: recurso ausente ou teste ainda pendente"
     ],
     "passos": [
-      "Reúna seus arquivos e preencha a tabela de operações. Marque cada item como aprovado, refazer, pendente ou indisponível.",
-      "Assista à sequência final e confira produto, movimento, cortes e áudio. Se ainda não existe, marque a entrega pendente e planeje a produção.",
-      "Escreva a nota de entrega com objetivo, configuração, evidências e limites. Separe somente arquivos revisados para compartilhar."
+      "ReÃºna seus arquivos e preencha a tabela de operaÃ§Ãµes. Marque cada item como aprovado, refazer, pendente ou indisponÃ­vel.",
+      "Assista Ã  sequÃªncia final e confira produto, movimento, cortes e Ã¡udio. Se ainda nÃ£o existe, marque a entrega pendente e planeje a produÃ§Ã£o.",
+      "Escreva a nota de entrega com objetivo, configuraÃ§Ã£o, evidÃªncias e limites. Separe somente arquivos revisados para compartilhar."
     ],
-    "molde": "Operação | configuração | custo | arquivo | revisão | situação\nTexto para vídeo | ...\nImagem para vídeo | ...\nQuatro câmeras | ...\nComeço e fim | ...\nElements | ...\nMulti-Shot | ...\nContinuidade | ...\nÁudio, edição e movimento | ...\nSequência final: <arquivo ou pendente>\nNota: objetivo, decisões e limites",
-    "pronto": "a tabela e a nota distinguem arquivos aprovados, testes pendentes e recursos indisponíveis",
-    "confira": "Só marque o projeto final concluído quando existir um vídeo revisado. A auditoria pode estar pronta com produção ainda pendente.",
-    "calma": "Divida as pendências em sessões. Comece pela que impede a sequência principal, mantendo o limite de gasto.",
-    "q": "A tabela está pronta, mas nenhum vídeo foi gerado. Qual situação é correta?",
+    "molde": "OperaÃ§Ã£o | configuraÃ§Ã£o | custo | arquivo | revisÃ£o | situaÃ§Ã£o\nTexto para vÃ­deo | ...\nImagem para vÃ­deo | ...\nQuatro cÃ¢meras | ...\nComeÃ§o e fim | ...\nElements | ...\nMulti-Shot | ...\nContinuidade | ...\nÃudio, ediÃ§Ã£o e movimento | ...\nSequÃªncia final: <arquivo ou pendente>\nNota: objetivo, decisÃµes e limites",
+    "pronto": "a tabela e a nota distinguem arquivos aprovados, testes pendentes e recursos indisponÃ­veis",
+    "confira": "SÃ³ marque o projeto final concluÃ­do quando existir um vÃ­deo revisado. A auditoria pode estar pronta com produÃ§Ã£o ainda pendente.",
+    "calma": "Divida as pendÃªncias em sessÃµes. Comece pela que impede a sequÃªncia principal, mantendo o limite de gasto.",
+    "q": "A tabela estÃ¡ pronta, mas nenhum vÃ­deo foi gerado. Qual situaÃ§Ã£o Ã© correta?",
     "opcoes": [
       "Projeto final entregue e aprovado",
-      "Planejamento pronto; produção pendente",
+      "Planejamento pronto; produÃ§Ã£o pendente",
       "Resultados comprovados sem arquivos"
     ],
     "correta": 1,
-    "observacao": "A mochila e os cartões representam a organização da entrega. São ilustrações didáticas, não resultados produzidos no Kling.",
-    "ex1": "Luiza mantém os arquivos rejeitados para explicar a decisão de correção.",
-    "ex2": "Davi aprova a sequência somente depois de comparar o produto com a referência.",
-    "tarefa": "Organize o laboratório e entregue a sequência",
+    "observacao": "A mochila e os cartÃµes representam a organizaÃ§Ã£o da entrega. SÃ£o ilustraÃ§Ãµes didÃ¡ticas, nÃ£o resultados produzidos no Kling.",
+    "ex1": "Luiza mantÃ©m os arquivos rejeitados para explicar a decisÃ£o de correÃ§Ã£o.",
+    "ex2": "Davi aprova a sequÃªncia somente depois de comparar o produto com a referÃªncia.",
+    "tarefa": "Organize o laboratÃ³rio e entregue a sequÃªncia",
     "resumo": [
-      "Registro: configuração, custo e arquivo por teste",
-      "Entrega: sequência curta revisada",
+      "Registro: configuraÃ§Ã£o, custo e arquivo por teste",
+      "Entrega: sequÃªncia curta revisada",
       "Limites: recurso ausente ou teste ainda pendente"
     ],
-    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geração ficam fora desse tempo.",
+    "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraÃ§Ã£o ficam fora desse tempo.",
     "cartoes": [
       [
-        "A tabela está pronta, mas nenhum vídeo foi gerado. Qual situação é correta?",
-        "Planejamento pronto; produção pendente"
+        "A tabela estÃ¡ pronta, mas nenhum vÃ­deo foi gerado. Qual situaÃ§Ã£o Ã© correta?",
+        "Planejamento pronto; produÃ§Ã£o pendente"
       ],
       [
         "O que conferir antes de seguir?",
-        "Só marque o projeto final concluído quando existir um vídeo revisado. A auditoria pode estar pronta com produção ainda pendente."
+        "SÃ³ marque o projeto final concluÃ­do quando existir um vÃ­deo revisado. A auditoria pode estar pronta com produÃ§Ã£o ainda pendente."
       ],
       [
-        "Qual evidência encerra esta prática?",
-        "a tabela e a nota distinguem arquivos aprovados, testes pendentes e recursos indisponíveis"
+        "Qual evidÃªncia encerra esta prÃ¡tica?",
+        "a tabela e a nota distinguem arquivos aprovados, testes pendentes e recursos indisponÃ­veis"
       ]
     ],
-    "aviso_tempo": "Leitura: cerca de 15 minutos. A prática usa 10 minutos ativos; geração e produção adicional dependem das filas e dos testes.",
-    "complemento": "Continuação de produção e documentação"
+    "aviso_tempo": "Leitura: cerca de 15 minutos. A prÃ¡tica usa 10 minutos ativos; geraÃ§Ã£o e produÃ§Ã£o adicional dependem das filas e dos testes.",
+    "complemento": "ContinuaÃ§Ã£o de produÃ§Ã£o e documentaÃ§Ã£o"
   }
 ]
