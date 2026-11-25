@@ -8,4 +8,4 @@ Duas personas: Luiza, 34, videomaker; Davi, 57, lojista. Todas as 15 aulas alcan
 - [leitura-aulas-4-6.md](leitura-aulas-4-6.md)
 - [leitura-aulas-7-9.md](leitura-aulas-7-9.md)
 
-Leitura de HTML, ilustrações e capturas mobile. Sem teste humano real ou geração autenticada no Kling.
+Leitura de HTML, ilustrações e capturas mobile. Sem teste humano real ou geraçêo autenticada no Kling.

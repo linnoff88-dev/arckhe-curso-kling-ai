@@ -13,4 +13,4 @@
 - https://www.capcut.com/resource/how-to-reverse-videos-in-capcut
 - https://www.capcut.com/resource/ai-enhance-video
 
-Conceitos e exercícios autorais. Guias antigos usados somente para identificar fluxos; sem copiar preços ou prometer disponibilidade atual. Verificação documental, sem teste autenticado de geração.
+Conceitos e exercícios autorais. Guias antigos usados somente para identificar fluxos; sem copiar preços ou prometer disponibilidade atual. Verificaçêo documental, sem teste autenticado de geraçêo.
