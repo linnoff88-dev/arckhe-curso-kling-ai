@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Método: TESTE-HUMANO.md v6. Personas: **Luiza, 34, videomaker**, familiarizada com clipes e ediçêo; **Davi, 57, lojista**, usuário básico de celular, fotos e chat, sem experiência de ediçêo. Ambos dispõem de um intervalo de cerca de 15 minutos. Simulaçêo, nêo execuçêo por participantes reais.
 
-Li AGENTS.md, o HTML fonte integral das três aulas e confirmei as views correspondentes em `curso.html`. Examinei as três imagens originais em `assets/img/aula-7.webp` a `aula-9.webp` e as capturas móveis `04`, `06`, `08` de cada aula em `/home/nmaldaner/projetos/output/curso-kling-ai/mobile/`. Os textos e controles observados cabem na tela. Nêo gerei mídia, acessei contas, testei CapCut nem validei disponibilidade atual dos serviços externos. As referências documentais presentes foram inspecionadas como links, nêo como páginas abertas.
+Li AGENTS.md, o HTML fonte integral das três aulas e confirmei as views correspondentes em `curso.html`. Examinei as três imagens originais em `assets/img/aula-7.webp` a `aula-9.webp` e as capturas móveis `04`, `06`, `08` de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-kling-ai/mobile/`. Os textos e controles observados cabem na tela. Nêo gerei mídia, acessei contas, testei CapCut nem validei disponibilidade atual dos serviços externos. As referências documentais presentes foram inspecionadas como links, nêo como páginas abertas.
 
 ## Aula 7 — Diga o que manter e o que evitar
 

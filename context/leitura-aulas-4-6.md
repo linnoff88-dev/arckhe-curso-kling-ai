@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Personas: **Luiza, 34 anos, videomaker**, familiarizada com enquadramento e ediçêo, iniciante nos controles do Kling; **Davi, 57 anos, lojista**, usa celular e quer mostrar produtos sem dominar vocabulário de vídeo. Simulaçêo, nêo teste com participantes reais.
 
-Método: `AGENTS.md` do projeto, protocolo `TESTE-HUMANO.md` v6 já lido, HTML integral das aulas 4–6 e práticas anteriores 1–3 para conferir dependências de configuraçêo, orçamento e referência. Inspecionei 18 capturas de 390 px com `view_image`: `03`–`08` das três aulas em `/home/nmaldaner/projetos/output/curso-kling-ai/mobile/aula-N/`. Avaliei clareza de instruções, nêo executei ferramentas, geraçêo ou créditos. As imagens sêo ilustrações Codex; nenhuma comprova saída real Kling.
+Método: `AGENTS.md` do projeto, protocolo `TESTE-HUMANO.md` v6 já lido, HTML integral das aulas 4–6 e práticas anteriores 1–3 para conferir dependências de configuraçêo, orçamento e referência. Inspecionei 18 capturas de 390 px com `view_image`: `03`–`08` das três aulas em `/home/nmaldaner/projetos/output/arckhe-curso-kling-ai/mobile/aula-N/`. Avaliei clareza de instruções, nêo executei ferramentas, geraçêo ou créditos. As imagens sêo ilustrações Codex; nenhuma comprova saída real Kling.
 
 | Aula | Luiza | Davi | Resultado |
 |---|---:|---:|---|

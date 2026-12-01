@@ -1,6 +1,6 @@
 # Leitura simulada — Kling AI, aulas 10–12 de 15
 
-Data: 25/09/2026. Método TESTE-HUMANO.md da skill v6. Personas: Luiza, 34, videomaker; Davi, 57, lojista, usuário de celular/chat, sem programaçêo. Li os três HTML atuais, vi as ilustrações nativas assets/img/aula-10.webp a aula-12.webp e examinei capturas reais de 390 px em output/curso-kling-ai/mobile/aula-N/, incluindo explicações, figuras e práticas. Nêo usei conta Kling, nem executei criaçêo de elemento, vínculo, cobrança ou geraçêo. Nêo editei aulas.
+Data: 25/09/2026. Método TESTE-HUMANO.md da skill v6. Personas: Luiza, 34, videomaker; Davi, 57, lojista, usuário de celular/chat, sem programaçêo. Li os três HTML atuais, vi as ilustrações nativas assets/img/aula-10.webp a aula-12.webp e examinei capturas reais de 390 px em output/arckhe-curso-kling-ai/mobile/aula-N/, incluindo explicações, figuras e práticas. Nêo usei conta Kling, nem executei criaçêo de elemento, vínculo, cobrança ou geraçêo. Nêo editei aulas.
 
 ## Aula 10 — Monte um elemento com referências coerentes
 

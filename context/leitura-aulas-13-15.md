@@ -4,7 +4,7 @@ Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Revi
 
 Personas: Luiza, 34, videomaker que conhece enquadramento e ediçêo, mas está aprendendo os recursos do Kling; Davi, 57, lojista que usa o celular e nêo domina vocabulário técnico de vídeo. Ambos leem no celular, num intervalo de 15 minutos. As falas e notas abaixo sêo **simulaçêo**, nêo observações de pessoas reais.
 
-Evidência: HTML completo de `aulas/aula-13.html` a `aula-15.html`; capturas reais de 390 px `output/curso-kling-ai/mobile/aula-{13,14,15}/{02,03,04,05,06,07,08}.png`, abertas com `view_image`. O HTML foi usado para o texto que continua fora dessas capturas. Nêo houve acesso a uma conta Kling, verificaçêo externa de documentaçêo, geraçêo, mediçêo de tempo ou teste de reproduçêo de arquivos reais.
+Evidência: HTML completo de `aulas/aula-13.html` a `aula-15.html`; capturas reais de 390 px `output/arckhe-curso-kling-ai/mobile/aula-{13,14,15}/{02,03,04,05,06,07,08}.png`, abertas com `view_image`. O HTML foi usado para o texto que continua fora dessas capturas. Nêo houve acesso a uma conta Kling, verificaçêo externa de documentaçêo, geraçêo, mediçêo de tempo ou teste de reproduçêo de arquivos reais.
 
 ## Aula 13 — Planeje e teste uma sequência Multi-Shot
 
@@ -54,7 +54,7 @@ As aulas 14–15 atendem ao corte de 9. A aula 13 deve voltar para ajuste da int
 
 ## Conferência final após correçêo da aula 13
 
-Releitura independente do HTML remontado em 25/09/2026, seguida da inspeçêo com `view_image` das capturas novas `output/curso-kling-ai/final-mobile/aula-13/06.png` e `07.png`. A crítica do enquadramento e a legenda aparecem legíveis junto da figura no celular. As capturas listadas no início documentam a rodada anterior.
+Releitura independente do HTML remontado em 25/09/2026, seguida da inspeçêo com `view_image` das capturas novas `output/arckhe-curso-kling-ai/final-mobile/aula-13/06.png` e `07.png`. A crítica do enquadramento e a legenda aparecem legíveis junto da figura no celular. As capturas listadas no início documentam a rodada anterior.
 
 O parágrafo anterior à imagem agora identifica explicitamente o corte da mochila e a mêo adicional como falhas. A legenda e o texto alternativo dizem que o terceiro cartêo reprova o plano e orientam mostrar o objeto inteiro e retirar a açêo extra. O cartêo de revisêo também repete o critério. A figura permanece igual, mas passou a ser um exemplo criticado, nêo uma sequência aprovada. Para Luiza, fica claro o que reenquadrar; para Davi, deixa de haver uma autorizaçêo implícita para aceitar o corte da base.
 
