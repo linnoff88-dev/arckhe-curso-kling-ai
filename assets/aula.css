@@ -17,8 +17,8 @@
   --bg:#15141B; --bg2:#1B1A23; --panel:#1F1D28; --panel2:#282532;
   --ink:#EFEAE0; --ink-soft:#D6D1DC; --muted:#ABA4BA;
   --line:#2F2B3B; --line2:#3F3A51;
-  --accent:#7CE0C6; --accent-ink:#10131A; --accent-soft:rgba(124,224,198,.12);
-  --warm:#F2B45C; --warm-soft:rgba(242,180,92,.12);
+  --accent:#6C67BD; --accent-ink:#10131A; --accent-soft:rgba(124,224,198,.12);
+  --warm:#AA85B1; --warm-soft:rgba(242,180,92,.12);
   --bad:#F0918A; --bad-soft:rgba(240,145,138,.10);
   --hl:rgba(242,180,92,.32);
   --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.25);
@@ -335,7 +335,7 @@ mark.hl{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
 .terminal{background:#16181D;border:1px solid #2B2F38;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .terminal .tela-top{background:#22252D;border-bottom-color:#2B2F38;color:#C9CED8}
 .terminal pre,.aula .terminal pre{background:transparent;border:0;border-radius:0;color:#E6E9EF;padding:14px 16px;margin:0;font-size:15px}
-.terminal .pr{color:#7CE0C6;user-select:none}
+.terminal .pr{color:#6C67BD;user-select:none}
 .terminal .out{color:#B7BDC9}
 .terminal .tela-nota{background:#1C1F26;color:#E6E9EF;margin:0;padding:10px 16px;border-top:1px solid #2B2F38;font-size:15px}
 /* material complementar: depois do fecho, fora do tempo e da contagem da aula */
