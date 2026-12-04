@@ -31,7 +31,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/cursos/291-kling-ai-v6-2-do-basico-ao-multi-shot/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
 <!-- /arckhe-backlink:v1 -->

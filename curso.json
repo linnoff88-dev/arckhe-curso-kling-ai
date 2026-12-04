@@ -1,19 +1,19 @@
 {
   "id": "kling-ai-v62",
-  "titulo": "Kling AI v6.2 ê¢â¬â do BêÂ¡sico ao Multi-Shot",
-  "titulo_html": "Kling AI: <em>da ideia êÂ  sequêÂªncia</em>",
+  "titulo": "Kling AI v6.2 — do Básico ao Multi-Shot",
+  "titulo_html": "Kling AI: <em>da ideia à sequência</em>",
   "curso_curto": "Kling AI v6.2",
-  "kicker": "Kling AI v6.2 êÂ· 5 mêÂ³dulos êÂ· 15 aulas",
-  "lead": "Escolha entradas, teste cêÂ¢mera e movimento, preserve referêÂªncias e revise uma sequêÂªncia de planos. Registre evidêÂªncias e custos de cada experimento.",
+  "kicker": "Kling AI v6.2 · 5 módulos · 15 aulas",
+  "lead": "Escolha entradas, teste câmera e movimento, preserve referências e revise uma sequência de planos. Registre evidências e custos de cada experimento.",
   "imagem_trilha": "assets/img/trilha.webp",
   "alt_trilha": "Videomaker e lojista planejam cenas para uma mochila laranja.",
-  "rodape": "Kling AI v6.2 êÂ· ARCKHê AI PRO êÂ· <a href=\"landing.html\">sobre o curso</a>",
+  "rodape": "Kling AI v6.2 · ARCKHê AI PRO · <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "MêÂ³dulo 1 êÂ· Escolha o caminho e controle as tentativas",
-      "resumo": "Registre a configuraêÂ§êÂ£o, diferencie texto de referêÂªncia visual e transforme falhas em testes pequenos.",
+      "titulo": "Módulo 1 · Escolha o caminho e controle as tentativas",
+      "resumo": "Registre a configuração, diferencie texto de referência visual e transforme falhas em testes pequenos.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "MêÂ³dulo 2 êÂ· CêÂ¢mera, duraêÂ§êÂ£o e ponto de chegada",
-      "resumo": "Planeje quatro movimentos comparêÂ¡veis e teste uma transiêÂ§êÂ£o com comeêÂ§o e fim observêÂ¡veis.",
+      "titulo": "Módulo 2 · Câmera, duração e ponto de chegada",
+      "resumo": "Planeje quatro movimentos comparáveis e teste uma transição com começo e fim observáveis.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "MêÂ³dulo 3 êÂ· Limites, tempo e fala",
-      "resumo": "Use restriêÂ§êÂµes sem contradiêÂ§êÂµes, diferencie efeitos de tempo e confira a sincronizaêÂ§êÂ£o de uma fala.",
+      "titulo": "Módulo 3 · Limites, tempo e fala",
+      "resumo": "Use restrições sem contradições, diferencie efeitos de tempo e confira a sincronização de uma fala.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "MêÂ³dulo 4 êÂ· ReferêÂªncias reutilizêÂ¡veis e ediêÂ§êÂ£o dirigida",
-      "resumo": "Organize um elemento, atribua funêÂ§êÂµes êÂ s referêÂªncias e prepare um movimento compatêÂ­vel com o personagem.",
+      "titulo": "Módulo 4 · Referências reutilizáveis e edição dirigida",
+      "resumo": "Organize um elemento, atribua funções às referências e prepare um movimento compatível com o personagem.",
       "aulas": [
         10,
         11,
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "titulo": "MêÂ³dulo 5 êÂ· Monte cenas e confira a continuidade",
-      "resumo": "Gere uma sequêÂªncia curta, avalie a passagem entre planos e reêÂºna evidêÂªncias do seu processo.",
+      "titulo": "Módulo 5 · Monte cenas e confira a continuidade",
+      "resumo": "Gere uma sequência curta, avalie a passagem entre planos e reúna evidências do seu processo.",
       "aulas": [
         13,
         14,
