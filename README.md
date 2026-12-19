@@ -1,4 +1,4 @@
-[![arckhe-curso-kling-ai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
+[![arckhe-curso-kling-ai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/)
 
 # Kling AI v6.2 — do Básico ao Multi-Shot
 
@@ -12,7 +12,7 @@ Estimativa de estudo e produção: 6–10 horas, além de filas e repetições. 
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -31,7 +31,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-kling-ai/guia/)
 <!-- /arckhe-backlink:v1 -->
